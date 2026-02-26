@@ -54,12 +54,13 @@ function Model({ url }) {
         })
     })
 
-    // Scale the model based on the viewport width (larger screens = larger model)
-    // using a more direct multiplier so it fills the background.
-    const scale = viewport.width * 1.5
-    // The model's origin needs an offset to push its shoulders down to the bottom crop line.
-    // The wider the viewport (larger scale), the further down it needs to shift.
-    const posY = -1.15 * scale
+    // Scale the model so it feels grand and takes up horizontal space
+    const scale = Math.max(viewport.width * 1.2, viewport.height * 1.2)
+
+    // Anchor exactly at the bottom border (-viewport.height / 2).
+    // The offset multiplier (0.8) drastically pushes the body down out of view,
+    // leaving only the collarbone/shoulders pointing up.
+    const posY = -(viewport.height / 2) - (scale * 0.8)
 
     return (
         <primitive

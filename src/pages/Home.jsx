@@ -465,7 +465,7 @@ export default function Home() {
                 {/* 3D Figure — middle bottom, placed behind text */}
                 <div className="absolute pointer-events-none flex justify-center items-end" style={{
                     left: 0,
-                    bottom: '-2vh',
+                    bottom: 0,
                     width: '100%',
                     height: '100%',
                     zIndex: 1,
