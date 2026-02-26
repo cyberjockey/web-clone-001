@@ -1,0 +1,4461 @@
+{
+  "homePage": {
+    "_createdAt": "2025-10-13T13:16:22Z",
+    "_id": "b85fe5d5-c1c7-446b-905d-9319ced5f63b",
+    "_rev": "aR9nprDubgezqbiAic0QHT",
+    "_system": {
+      "base": {
+        "id": "b85fe5d5-c1c7-446b-905d-9319ced5f63b",
+        "rev": "67j8gdM9LsWSf6XyObzRhR"
+      }
+    },
+    "_type": "homePage",
+    "_updatedAt": "2026-01-22T17:58:02Z",
+    "capabilities": [
+      {
+        "_key": "6f64430b8fe8",
+        "label": "Experience Strategy & Design",
+        "number": "[ 04 ]",
+        "videoURL": {
+          "_type": "file",
+          "asset": "/assets/3264dc3050d9f3f483718f1ba3b7896b9ea9a775.mp4"
+        }
+      },
+      {
+        "_key": "8b66a77d9a68",
+        "label": "3D Visualisation",
+        "number": "[ 01 ]",
+        "videoURL": {
+          "_type": "file",
+          "asset": "/assets/a9efedb630224d47cb840e4b2b936d2cd0ff871a.mp4"
+        }
+      },
+      {
+        "_key": "10f6e680b098",
+        "label": "Rapid Concept Prototyping",
+        "number": "[ 05 ]",
+        "videoURL": {
+          "_type": "file",
+          "asset": "/assets/62e071ed2d4888d7c48b72d35db50b446dcffffa.mp4"
+        }
+      },
+      {
+        "_key": "55e851d3e687",
+        "label": "Motion & Production",
+        "number": "[ 02 ]",
+        "videoURL": {
+          "_type": "file",
+          "asset": "/assets/39602ffe93f88dcb09683a0f6d38cfa4e33d6a38.mp4"
+        }
+      },
+      {
+        "_key": "5093792c4528",
+        "label": "Website & App Experience",
+        "number": "[ 03 ]",
+        "videoURL": {
+          "_type": "file",
+          "asset": "/assets/2071d123afba49b552e1d24184fb405724576302.mp4"
+        }
+      }
+    ],
+    "capabilitiesCallToAction": {
+      "label": "START A PROJECT",
+      "url": "/contact"
+    },
+    "capabilitiesImage": {
+      "_type": "image",
+      "asset": "/assets/195250563f03d6423593b63f7e35ba5d30964671-568x568.jpg"
+    },
+    "contactInfo": {
+      "address": "73 Tib St,\nManchester,\nM4 1LS",
+      "status": "status open",
+      "time": "09:45"
+    },
+    "heroSubtitle": "Award-winning motion, design and interactive experiences that connect culture, technology, and contemporary aesthetics.",
+    "heroTitle": [
+      {
+        "_key": "befb465c6f9a",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "11463c1b99a6",
+            "_type": "span",
+            "marks": [],
+            "text": "EXPERT DIGITAL"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      },
+      {
+        "_key": "9b2bb3196acc",
+        "_type": "block",
+        "children": [
+          {
+            "_key": "11463c1b99a6",
+            "_type": "span",
+            "marks": [],
+            "text": "PRODUCTION"
+          }
+        ],
+        "markDefs": [],
+        "style": "normal"
+      }
+    ],
+    "intersectionCallToAction": {
+      "label": "The Studio",
+      "url": "/studio"
+    },
+    "intersectionImage": {
+      "_type": "image",
+      "aspectRatio": 0.5625,
+      "vimeoURL": "https://vimeo.com/1145249700"
+    },
+    "intersectionText": "Our approach sits where creativity and technical imagination meet. We explore emerging technologies with a practical, artistic eye, shaping them into experiences that feel human and memorable.\n\nOur curiosity is what keeps our work moving forward. It pushes us to stay close to new ideas, new tools and new ways of seeing. It keeps our aesthetics evolving and our technical approach sharp. It\u2019s the energy that ensures every project feels considered and ready for the world it\u2019s going into.",
+    "intersectionTitle": "art, technology, experience.",
+    "sectionOneCallout": "Studio Dialect explores how technology can shape the way people move, feel and interact. \n\nFrom websites to installations, we design experiences that sit comfortably at the edge of what\u2019s possible, guided by a belief in thoughtful design, meaningful experiences and a love of solving hard problems.",
+    "sectionOneCalloutLink": {
+      "label": "ALL PROJECTS",
+      "url": "/projects"
+    },
+    "sectionOneTitle": "INTERSECTING\nCULTURE",
+    "sectionOneTitleBottom": "&\nTECHNOLOGY",
+    "sectionTwoText": "Our work is grounded in research and experimentation. We help brands make sense of emerging technologies and turn them into clear, purposeful experiences that stay with people. \n\nEverything we create is built in close collaboration with our clients and agency partners, working together to bring ideas to life with clarity and intention.",
+    "showreelVideo": {
+      "_type": "file",
+      "aspectRatio": 1,
+      "previewVimeoURL": "https://vimeo.com/1144457641",
+      "vimeoURL": "https://vimeo.com/1143419566"
+    },
+    "spiralImages": [
+      {
+        "_key": "35ded82958cb",
+        "_type": "image",
+        "asset": "/assets/4f807995c89f29556760dfa3d6e13e0dfdfd5431-600x800.png",
+        "label": "Blossom & Bloom AR Game",
+        "url": "/projects/heinemann-blossom-and-bloom-ar-experience"
+      },
+      {
+        "_key": "93c2e6373eea",
+        "_type": "image",
+        "asset": "/assets/9db89dd7267eb081be98e032b6a0450fc282194e-600x800.png",
+        "label": "Adidas Crazyfast",
+        "url": "/projects/adidas-x-crazyfast-london"
+      },
+      {
+        "_key": "af002a6eea6e",
+        "_type": "image",
+        "asset": "/assets/09d746dc848ed0f742e9e3f97ac9f9cbbec8dccf-600x800.png",
+        "label": "Nike AMD",
+        "url": "/projects/nike-interactive-amd"
+      },
+      {
+        "_key": "fde344ee44cc",
+        "_type": "image",
+        "asset": "/assets/ced610dc51263b04033f35486f5fb02267bef923-600x800.png",
+        "label": "Breitling",
+        "url": "/projects/breitling-3d-holograms"
+      },
+      {
+        "_key": "8111be4a5ccc",
+        "_type": "image",
+        "asset": "/assets/9de0b71c49d3b443640f09abab65a4d53c0a126d-600x800.png",
+        "label": "Squatwolf",
+        "url": "/projects/squatwolf-web-and-app-reimagining"
+      },
+      {
+        "_key": "728660c73586",
+        "_type": "image",
+        "asset": "/assets/304917e1f9b50248319fc707b08192085c6ea870-600x800.png",
+        "label": "On Running",
+        "url": "/projects/on-running-cutting-edge-retail-display"
+      },
+      {
+        "_key": "83c3b35b9dd7",
+        "_type": "image",
+        "asset": "/assets/b8fd04c5cbf29e6f6888d3070ad7a438120d5c5d-600x800.png",
+        "label": "HOKA TRAINING CAMP",
+        "url": "/projects/hoka-utmb-base-camp-web-ar-experience"
+      },
+      {
+        "_key": "bc82d97683ff",
+        "_type": "image",
+        "asset": "/assets/be06227df5584683a466ab79fd47c8f79b09f767-600x800.png",
+        "label": "Adidas Crazyfast",
+        "url": "/projects/adidas-x-crazyfast-london"
+      },
+      {
+        "_key": "65245436470b",
+        "_type": "image",
+        "asset": "/assets/e329bb54474b4c03edda1642c55b352d9b609362-600x800.png",
+        "label": "Face Your Fears",
+        "url": "/projects/netflix-face-your-fears-ai-photobooth"
+      },
+      {
+        "_key": "97f6f96b62a3",
+        "_type": "image",
+        "asset": "/assets/76bb0cc371de0781523f0fe6050b25d022589de1-600x800.png",
+        "label": "Mont Blanc",
+        "url": "/projects/montblanc-interactive-clouds-holograms"
+      },
+      {
+        "_key": "6b8fb65af282",
+        "_type": "image",
+        "asset": "/assets/29eb161177cea7a9720c2499766c189cc96d32d4-600x800.png",
+        "label": "Google Pixel Fold",
+        "url": "/projects/google-pixel-fold-anamorphic-billboard"
+      },
+      {
+        "_key": "ef8db520c249",
+        "_type": "image",
+        "asset": "/assets/93df45e94807536d5d0e0265bd85a728c193f54c-600x800.png",
+        "label": "Skimasters",
+        "url": "/projects/heinemann-skimasters-motion-game"
+      },
+      {
+        "_key": "2a616064f6a1",
+        "_type": "image",
+        "asset": "/assets/4ff39151de280576e03861199e28673883796872-600x800.png",
+        "label": "Adidas Crazyfast",
+        "url": "/projects/adidas-x-crazyfast-london"
+      },
+      {
+        "_key": "d7740fc62a8d",
+        "_type": "image",
+        "asset": "/assets/6f1058e6f8291bc75f83c0353577d0e25e7b3a8f-600x800.png",
+        "label": "Blossom & Bloom AR Game",
+        "url": "/projects/heinemann-blossom-and-bloom-ar-experience"
+      },
+      {
+        "_key": "a4d2435ff353",
+        "_type": "image",
+        "asset": "/assets/affedda72854b10d583f965de3519cac0a90d9ea-600x800.png",
+        "label": "Face Your Fears",
+        "url": "/projects/netflix-face-your-fears-ai-photobooth"
+      },
+      {
+        "_key": "300ec0f09068",
+        "_type": "image",
+        "asset": "/assets/cff32326b9ac5e668ee546ba07e9111fd0142e4a-600x800.png",
+        "label": "Mont Blanc",
+        "url": "/projects/montblanc-interactive-clouds-holograms"
+      },
+      {
+        "_key": "9232a5d2a421",
+        "_type": "image",
+        "asset": "/assets/3aff6915e3b45a5ae257c3695aa7d5b4c1d39077-600x800.png",
+        "label": "Google Pixel Fold",
+        "url": "/projects/google-pixel-fold-anamorphic-billboard"
+      },
+      {
+        "_key": "c79bc9b1c3b0",
+        "_type": "image",
+        "asset": "/assets/2978909820fd1f8fcf0b56c7cb368ed903953cd5-600x800.png",
+        "label": "Nike AMD",
+        "url": "/projects/nike-interactive-amd"
+      },
+      {
+        "_key": "eae3236043a1",
+        "_type": "image",
+        "asset": "/assets/a84316ef792c34e3f8138508334f721fc7baf713-600x800.png",
+        "label": "Face Your Fears",
+        "url": "/projects/netflix-face-your-fears-ai-photobooth"
+      },
+      {
+        "_key": "5135878615a7",
+        "_type": "image",
+        "asset": "/assets/c573016faa0767876092ec34c420de96df7bb0a5-600x800.png",
+        "label": "Blossom & Bloom AR Game",
+        "url": "/projects/heinemann-blossom-and-bloom-ar-experience"
+      },
+      {
+        "_key": "06c31e139f66",
+        "_type": "image",
+        "asset": "/assets/4ffd25dec2620e4deab3b708f8735e91d0aeea92-600x800.png",
+        "label": "Breitling",
+        "url": "/projects/breitling-3d-holograms"
+      },
+      {
+        "_key": "739a6bce6558",
+        "_type": "image",
+        "asset": "/assets/df545474241329f0bfb5a937ca8debb343be6c1b-600x800.png",
+        "label": "Coke Zero",
+        "url": "/projects/cocacola-coke-zero-take-a-taste-interactive"
+      },
+      {
+        "_key": "a86bc15ed996",
+        "_type": "image",
+        "asset": "/assets/344ed43d854b5360e5eff1b46aa532919cd79564-600x800.png",
+        "label": "Google Pixel Fold",
+        "url": "/projects/google-pixel-fold-anamorphic-billboard"
+      },
+      {
+        "_key": "13701cc28309",
+        "_type": "image",
+        "asset": "/assets/a4915b6a0b70483708129eabb6dc44ec50250ee0-600x800.png",
+        "label": "HOKA TRAINING CAMP",
+        "url": "/projects/hoka-utmb-base-camp-web-ar-experience"
+      },
+      {
+        "_key": "59aa4794d921",
+        "_type": "image",
+        "asset": "/assets/879b4e21ce3388ecad5a83b0aa876bf9ed2b151e-600x800.png",
+        "label": "Breitling",
+        "url": "/projects/breitling-3d-holograms"
+      },
+      {
+        "_key": "7f452f097f39",
+        "_type": "image",
+        "asset": "/assets/653af15b8ed8760bd8a6b396a39e61dca41ca43e-600x800.png",
+        "label": "Coke Zero",
+        "url": "/projects/cocacola-coke-zero-take-a-taste-interactive"
+      },
+      {
+        "_key": "d9078a78a30c",
+        "_type": "image",
+        "asset": "/assets/975f44fa90e9f07d913c182800144f16c9880605-600x800.png",
+        "label": "Squatwolf",
+        "url": "/projects/squatwolf-web-and-app-reimagining"
+      },
+      {
+        "_key": "844e35efa3a6",
+        "_type": "image",
+        "asset": "/assets/1253672390c29826f51790b2265e2448d932e4c9-600x800.png",
+        "label": "Breitling",
+        "url": "/projects/breitling-3d-holograms"
+      },
+      {
+        "_key": "c0ac9e613cd7",
+        "_type": "image",
+        "asset": "/assets/19a055bb92069254bce0aaf5733da4a27533c285-600x800.png",
+        "label": "The Northface Vectiv",
+        "url": "/projects/the-north-face-vectiv-immersive-vr-experience"
+      },
+      {
+        "_key": "c5d7c6f35264",
+        "_type": "image",
+        "asset": "/assets/892989b20cde73e1172a328f1ee3fe15917802c9-600x800.png",
+        "label": "Mclaren Korean",
+        "url": "/projects/mclaren-artura-spider-s-korea-launch-event"
+      },
+      {
+        "_key": "38867b5f2a49",
+        "_type": "image",
+        "asset": "/assets/73ac2c9734834cadaa54687f71667681c5db79a7-600x800.png",
+        "label": "HOKA UTMB",
+        "url": "/projects/hoka-utmb-web-ar-experience"
+      },
+      {
+        "_key": "7e9febe54a3d",
+        "_type": "image",
+        "asset": "/assets/4139dce154255d372c4eec1949d3b75e3da66274-600x800.png",
+        "label": "Adidas Crazyfast",
+        "url": "/projects/adidas-x-crazyfast-london"
+      },
+      {
+        "_key": "9f11690bdc18",
+        "_type": "image",
+        "asset": "/assets/095fa0ff7c73d89252cd55e131eb30c13797f109-600x800.png",
+        "label": "Nike AMD",
+        "url": "/projects/nike-interactive-amd"
+      },
+      {
+        "_key": "96ceefedfeb5",
+        "_type": "image",
+        "asset": "/assets/54364056e6c98fae4f668aa85824dba4b8f2c9ea-600x800.png",
+        "label": "Google Pixel Fold",
+        "url": "/projects/google-pixel-fold-anamorphic-billboard"
+      },
+      {
+        "_key": "548726733926",
+        "_type": "image",
+        "asset": "/assets/6412fa293203c485987965deb248b8f9594334ce-600x800.png",
+        "label": "On Running",
+        "url": "/projects/on-running-cutting-edge-retail-display"
+      },
+      {
+        "_key": "48db9cb2d895",
+        "_type": "image",
+        "asset": "/assets/25ba62f359e9e80277f3c022550d42c361f495b8-600x800.png",
+        "label": "Liquid R&D",
+        "url": "/research/water-bending"
+      },
+      {
+        "_key": "0b94df349519",
+        "_type": "image",
+        "asset": "/assets/93a6e5baca0166430b6678c64e94d7edbadcb3e7-600x800.png",
+        "label": "HOKA UTMB",
+        "url": "/projects/hoka-utmb-web-ar-experience"
+      },
+      {
+        "_key": "3bd8aa83b733",
+        "_type": "image",
+        "asset": "/assets/69c206ae7df00adb4310cbfb501c614e210e071d-600x800.png",
+        "label": "Mont Blanc",
+        "url": "/projects/montblanc-interactive-clouds-holograms"
+      },
+      {
+        "_key": "2f8712e4df7c",
+        "_type": "image",
+        "asset": "/assets/9ca12081de73c006ee04122a3cddc64a7b336d08-600x800.png",
+        "label": "Mclaren Korean",
+        "url": "/projects/mclaren-artura-spider-s-korea-launch-event"
+      },
+      {
+        "_key": "f0dbdfdaf58f",
+        "_type": "image",
+        "asset": "/assets/6db48ac657d8dbb78f9e85ec0a8c75058003c5d6-600x800.png",
+        "label": "Nike AMD",
+        "url": "/projects/nike-interactive-amd"
+      },
+      {
+        "_key": "90ec9c9996c4",
+        "_type": "image",
+        "asset": "/assets/f1f1b191661ac69eaa04c38cd1e1fa4614942781-600x800.png",
+        "label": "Mclaren Korea",
+        "url": "/projects/mclaren-artura-spider-s-korea-launch-event"
+      },
+      {
+        "_key": "499161e46a04",
+        "_type": "image",
+        "asset": "/assets/7c377c3ef4332aa651717ffaf59b2505a3ebdf41-600x800.png",
+        "label": "Mclaren Korean",
+        "url": "/projects/mclaren-artura-spider-s-korea-launch-event"
+      },
+      {
+        "_key": "ec6722ce1ea1",
+        "_type": "image",
+        "asset": "/assets/4b53e99ff6cd582c1ade5c69201bcfe1ca7eaac0-600x800.png",
+        "label": "Breitling",
+        "url": "/projects/breitling-3d-holograms"
+      },
+      {
+        "_key": "0035e95c702d",
+        "_type": "image",
+        "asset": "/assets/dcc7a54a261453e0d9e9c1bedc9f370bccbac1bf-600x800.png",
+        "label": "Mclaren Korean",
+        "url": "/projects/mclaren-artura-spider-s-korea-launch-event"
+      },
+      {
+        "_key": "52fb2d603676",
+        "_type": "image",
+        "asset": "/assets/1f345fd25aa3a64e45124544561695866f90c528-600x800.png",
+        "label": "On Running",
+        "url": "/projects/on-running-cutting-edge-retail-display"
+      },
+      {
+        "_key": "7808bac51ca9",
+        "_type": "image",
+        "asset": "/assets/ee348b50b16cfa859e3cb89869c36e06614ff6dd-600x800.png",
+        "label": "Nike AMD",
+        "url": "/projects/nike-interactive-amd"
+      },
+      {
+        "_key": "ed15e88d0b45",
+        "_type": "image",
+        "asset": "/assets/654b482fac136b13a2ff9a2e17ad1afa0e206c93-600x800.png",
+        "label": "Mclaren Korean",
+        "url": "/projects/mclaren-artura-spider-s-korea-launch-event"
+      },
+      {
+        "_key": "266d24b1580d",
+        "_type": "image",
+        "asset": "/assets/f15747bcc71136796446f60c8d55b2e06a1e37d2-600x800.png",
+        "label": "Skimasters",
+        "url": "/projects/heinemann-skimasters-motion-game"
+      },
+      {
+        "_key": "4f8eecb02c64",
+        "_type": "image",
+        "asset": "/assets/4119571939edcfc9538b4402795a37017280b436-600x800.png",
+        "label": "Squatwolf",
+        "url": "/projects/squatwolf-web-and-app-reimagining"
+      },
+      {
+        "_key": "e57a685352b4",
+        "_type": "image",
+        "asset": "/assets/5356a8948ab7797200c8926962af7c97ebee6bc2-600x800.png",
+        "label": "On Running",
+        "url": "/projects/on-running-cutting-edge-retail-display"
+      },
+      {
+        "_key": "c33077855e59",
+        "_type": "image",
+        "asset": "/assets/ea9085e4d46249f75a8a434b67bd511f18c281df-600x800.png",
+        "label": "HOKA UTMB",
+        "url": "/projects/hoka-utmb-web-ar-experience"
+      },
+      {
+        "_key": "5b8b37a07599",
+        "_type": "image",
+        "asset": "/assets/e91bedd9e98f34d08536c99f5be973b0f8b9c754-600x800.png",
+        "label": "Mont Blanc",
+        "url": "/projects/montblanc-interactive-clouds-holograms"
+      },
+      {
+        "_key": "14a15978480c",
+        "_type": "image",
+        "asset": "/assets/90ae1bdae6a824ca3bcf7e84a9c5503463b88da8-600x800.png",
+        "label": "The Northface Vectiv",
+        "url": "/projects/the-north-face-vectiv-immersive-vr-experience"
+      },
+      {
+        "_key": "97ede5501160",
+        "_type": "image",
+        "asset": "/assets/cd04d9d617ef591c6980feb26da509b7e171bd96-600x800.png",
+        "label": "On Running",
+        "url": "/projects/on-running-cutting-edge-retail-display"
+      },
+      {
+        "_key": "2e0ebdd290a5",
+        "_type": "image",
+        "asset": "/assets/1479dbc40d45acaf332be1ead74a6bc8e3dd488b-600x800.png",
+        "label": "Skimasters",
+        "url": "/projects/heinemann-skimasters-motion-game"
+      },
+      {
+        "_key": "c4bb53d5d471",
+        "_type": "image",
+        "asset": "/assets/e2734d8807710d41d5a35567f723b4ffb42f9b86-600x800.png",
+        "label": "The Northface Vectiv",
+        "url": "/projects/the-north-face-vectiv-immersive-vr-experience"
+      },
+      {
+        "_key": "cf3b02c28376",
+        "_type": "image",
+        "asset": "/assets/9e726b0af4be0e615878a2c551eb268697ef502c-600x800.png",
+        "label": "Mont Blanc",
+        "url": "/projects/montblanc-interactive-clouds-holograms"
+      },
+      {
+        "_key": "f047e5cecab7",
+        "_type": "image",
+        "asset": "/assets/d36920cf0f912c9bfaedb4e2e2c4818acf70ef31-600x800.png",
+        "label": "Mclaren Korean",
+        "url": "/projects/mclaren-artura-spider-s-korea-launch-event"
+      }
+    ],
+    "worldLink": {
+      "label": "Let's Play",
+      "url": "/easter-egg"
+    }
+  },
+  "settings": null,
+  "projects": [
+    {
+      "_createdAt": "2025-11-25T15:36:18Z",
+      "_id": "017eaf52-1651-4655-8df6-f98771cd7456",
+      "_rev": "aR9nprDubgezqbiAibdtaN",
+      "_system": {
+        "base": {
+          "id": "017eaf52-1651-4655-8df6-f98771cd7456",
+          "rev": "E5lNx8gMPU5mplcgc1GkhB"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-22T16:44:58Z",
+      "category": [
+        "DOOH",
+        "3D",
+        "Web/App",
+        "Immersive",
+        "Interactive"
+      ],
+      "client": "Haeckels / Dulcie R&D",
+      "collaborators": "Internal Dialect Team",
+      "content": [
+        {
+          "_key": "f1456880ea28",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "c1f8c3976950",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "3bb74b30f405",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We used a variety of web, offline and real-time technologies to create an immersive and connected e-commerce experience. An exercise in making large scale interaction not only as frictionless as possible but also ensuring it's commercially pointed. Using the gyro on the user's phone to elevate the sense of an exploratory 'inverse space' while also giving them instant control, command and the ability to purchase directly from a large DOOH billboard."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "c84d865c0fe8",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140463749"
+          }
+        },
+        {
+          "_key": "198718bbcc5c",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1140432372"
+          },
+          "imageRight": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140432236"
+          }
+        },
+        {
+          "_key": "b93a65c27cc0",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1140432372"
+          }
+        },
+        {
+          "_key": "69cf680b5979",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1140432335"
+          }
+        },
+        {
+          "_key": "385bf5050929",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1140432312"
+          }
+        },
+        {
+          "_key": "3877b53bc4d9",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140432355"
+          }
+        }
+      ],
+      "description": "We used a variety of web, offline and real-time technologies to create an immersive and connected e-commerce experience.",
+      "images": [
+        {
+          "_key": "32da839c0ada",
+          "_type": "image",
+          "asset": "/assets/97af13ddbe85ad6685900ddc54b0136f0a694b43-284x272.png"
+        },
+        {
+          "_key": "0260bc91ced0",
+          "_type": "image",
+          "asset": "/assets/75ad786e526f76eb64945f5240132171f3f4f5cc-284x383.png"
+        },
+        {
+          "_key": "d2bf44e6f4d8",
+          "_type": "image",
+          "asset": "/assets/80e35856f43162a224b8900cd66284f72da97abe-284x272.png"
+        },
+        {
+          "_key": "6365ada96d89",
+          "_type": "image",
+          "asset": "/assets/060f33e1b24ca7849395c6019105e49aeba1947d-284x383.png"
+        }
+      ],
+      "order": 14,
+      "services": "Creative Direction\nInteractive Experience\nMotion Design\nUI/UX\nWebsite Design\nMotion Design",
+      "slug": {
+        "_type": "slug",
+        "current": "haeckels-dulcie-live-interactive-dooh-research-and-development"
+      },
+      "title": "Live Interactive DOOH"
+    },
+    {
+      "_createdAt": "2026-01-08T10:10:32Z",
+      "_id": "091f0d45-2003-417b-a340-7560d35a525a",
+      "_rev": "aR9nprDubgezqbiAibdpjL",
+      "_system": {
+        "base": {
+          "id": "091f0d45-2003-417b-a340-7560d35a525a",
+          "rev": "RYkHCkiIeEz3h3Nrl87UF8"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-22T16:44:31Z",
+      "category": [
+        "VR/AR",
+        "Immersive",
+        "Web/App",
+        "3D"
+      ],
+      "client": "The North Face",
+      "collaborators": "The North Face\nMongoose",
+      "content": [
+        {
+          "_key": "1ed429b11d3f",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "1b8d8fadf7d6",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "9a601d7b1e36",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The North Face set out to launch VECTIV, a trail running shoe built from the ground up to change the sport. At the same moment, elite ultra runner Pau Capell was attempting to break the 20 hour barrier at UTMB, one of the most demanding endurance races in the world, set around the Mont Blanc massif."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "5577f998d96f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "9a601d7b1e36",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "With global travel restrictions still in place, The North Face and their comms agency, Mongoose needed a way to connect journalists and key voices to the scale, intensity, and emotion of this moment. Our role was to find a way to bring people as close to the race, the athletes, and the innovation as possible, without them ever leaving home."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "248bd50363da",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "9a601d7b1e36",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The answer was an immersive VR experience, shipped directly to press and influencers alongside the VECTIV shoe, transporting them into the heart of UTMB and the landscapes that define it."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "161abab65f3d",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1152502722"
+          }
+        },
+        {
+          "_key": "b786db968fd0",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "546074c8c0f4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a7e9088c3e27",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Nature was not just a backdrop for the experience, it became a material in its own right. As part of the production, we LiDAR scanned sections of the Mont Blanc massif, capturing the terrain with extreme precision. These scans allowed us to build virtual moments that blended seamlessly with the VECTIV shoe, the typography, and the wider visual language of the experience."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "39f2805ff0f3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "df1da366183b",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "By weaving design directly into the scanned landscape, we were able to create a world that felt grounded in reality while still feeling elevated and intentional. Rock forms, elevation data, and natural textures became part of a crafted visual system that surrounded the viewer. The result was a deeply immersive, design led environment where product, performance, and place were inseparable, pulling viewers further into the story of the mountain and the innovation built to move across it."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Mountain and Material"
+        },
+        {
+          "_key": "743a71ff49e3",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1152282010"
+          }
+        },
+        {
+          "_key": "ad6aeabdaa89",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/93538b259bbae0c8697c5f60938441082ef53ea9-3652x2052.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "eda135f19a42",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1152285435"
+          },
+          "imageRight": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1152285452"
+          }
+        },
+        {
+          "_key": "92ab2bce301f",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1152285467"
+          },
+          "imageRight": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1152285486"
+          }
+        },
+        {
+          "_key": "05b7004505ca",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1152283694"
+          }
+        },
+        {
+          "_key": "07a9212ba003",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "48f2caed0983",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4726b12025b4",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Capturing UTMB properly meant meeting the race on its own terms. Over the course of a 10 day shoot, our agile team worked at high altitude across three countries, following the course as it wrapped around Mont Blanc. Conditions were often harsh and unpredictable, from snow covered ridgelines to long days navigating remote terrain with limited access and tight windows."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "f906585d0bc7",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4726b12025b4",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Everything was captured in 11K 360 video, demanding precision, speed, and resilience from the entire crew. Filming at altitude, carrying specialist equipment, and working around race conditions required careful planning and constant adaptation. It was a production defined by physical challenge, compressed timelines, and the need to get it right first time."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Production Under Extreme Conditions"
+        },
+        {
+          "_key": "ac395b2dcf85",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/c9523e0675bd169641f8a9152516f6864a592414-3648x2052.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "b5d4183fe98f",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/360c996ba52653c607aeade286fb7b145c1ac146-3624x2036.png",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/8a1fa7c737e751f49a9b0ee87303e2f359a5f1cf-3624x2036.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "8b490c9e38ff",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/fa562ab79db32955e5670dd98dbeced5cc6b08cc-3648x2052.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "f30bf9d955c5",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/271b16b84921dac1d49e4526546018956a833691-3600x2024.png",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/4415e0437a4b853d0977115ccfff95ff74ea3392-3600x2024.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "935ac970f1f3",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1152291803"
+          }
+        },
+        {
+          "_key": "5788c0dd78d3",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "1c7420c0efff",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "89b3364b6844",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "At the centre of the experience were the athletes themselves. Working closely with Pau Capell, James Poole from The North Face Explorer Team, and Fernanda Maciel, one of the leading female ultra runners at the time, we focused on the human stories that make UTMB so powerful."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "d218e9f239a9",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "89b3364b6844",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Rather than simply documenting the race, the experience invited viewers into pivotal moments along the course. Moments of focus, fatigue, determination, and awe, set against the vast scale of Mont Blanc. The race became the backdrop for understanding what the VECTIV shoe was designed for, uncompromising terrain, relentless distance, and athletes operating at the very edge of performance."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "141f75c6d3b3",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "89b3364b6844",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Through these stories, the shoe\u2019s innovation was not just explained, but felt. Its purpose and performance were inseparable from the environment and the people pushing through it."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Real Stories at the Heart of the Race"
+        },
+        {
+          "_key": "d433280a783b",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1152500435"
+          }
+        },
+        {
+          "_key": "e134897784a5",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1152510544"
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/af3eec7fb6fc9aed5f0d9420e013dc8ed0ce88fa-3652x2054.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "b222d2559f75",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1152500152"
+          }
+        }
+      ],
+      "description": "A VR experience shipped directly to press and influencers alongside the VECTIV shoe, transporting them into the heart of UTMB.",
+      "images": [
+        {
+          "_key": "d40d47acf243",
+          "_type": "image",
+          "asset": "/assets/97f8b1e98d0e32073ad41040b1bec2952ac9abc1-568x766.png"
+        },
+        {
+          "_key": "81df7e782d3d",
+          "_type": "image",
+          "asset": "/assets/f68ba8dca4a3b91cb4d6341b25b9e8a7dbffcfd0-568x622.png"
+        },
+        {
+          "_key": "dbb8c8eb95b8",
+          "_type": "image",
+          "asset": "/assets/123f1be9c0ac33bfc7fd44b83ee7fd289b45144d-568x766.png"
+        },
+        {
+          "_key": "597643aa5563",
+          "_type": "image",
+          "asset": "/assets/c42207fcd8bc1c74d01a2101772d3f967c620a58-568x622.png"
+        }
+      ],
+      "order": 15,
+      "services": "VR Experience\nAudio Design\n360 Video Production\nCreative Direction\nUI/UX",
+      "slug": {
+        "_type": "slug",
+        "current": "the-north-face-vectiv-immersive-vr-experience"
+      },
+      "title": "Vectiv Immersive\nVR Experience"
+    },
+    {
+      "_createdAt": "2025-11-21T11:51:26Z",
+      "_id": "246e0f1a-fed5-4106-bfc2-e7ac5442c09f",
+      "_rev": "aR9nprDubgezqbiAibhosZ",
+      "_system": {
+        "base": {
+          "id": "246e0f1a-fed5-4106-bfc2-e7ac5442c09f",
+          "rev": "mdKrUCNzl6jdLUKpAzKDBu"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-22T16:57:26Z",
+      "category": [
+        "Web/App",
+        "3D",
+        "Interactive",
+        "Brand"
+      ],
+      "client": "Internal R&D",
+      "collaborators": "Internal Dialect Team",
+      "content": [
+        {
+          "_key": "66811c8a3f7b",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1139275978"
+          }
+        },
+        {
+          "_key": "8b23b9700891",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "32090e99d5a9",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "65c56a413aa3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "At Dialect, we don\u2019t just build tools; we choreograph moments. Our AI-powered photo booth isn\u2019t just tech, it\u2019s a glimpse into how we rapidly turn emerging technology into immersive, creative experiences."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "1af93a1b8ba9",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "65c56a413aa3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "As part of some internal R&D, we brought it to life through a Halloween-themed cinematic experience, a quick-turnaround, creative-first tech demo that captures the kind of work we thrive on."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "c0273d3292f1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "65c56a413aa3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Working on any screen, no camera or high powered PC, users simply scan a QR code, select their favourite style, take a selfie on their phone and the results are delivered on both screens inside 60 seconds. All the heavy lifting is handled on our AI cloud solution. It allows us to minimise the on-site hardware requirement and decrease the wait times."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "FICTION FREE FEAR FEST"
+        },
+        {
+          "_key": "3f851b60db72",
+          "_type": "bentoRightRow",
+          "largeImage": {
+            "_type": "image",
+            "aspectRatio": 0.5625,
+            "vimeoURL": "https://vimeo.com/1139278544"
+          },
+          "smallImageBottom": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1139278446"
+          },
+          "smallImageTop": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1139278483"
+          }
+        },
+        {
+          "_key": "011046df8735",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "46e2777fa767",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "0673d6b47b93",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "With each R&D sprint in the studio, we balance creative, technical, and commercial thinking. We quickly ideated, prototyped, and deployed an AI-driven experience that let users step into a retro Netflix-like world.\n\nThe result? A proof of concept that not only entertained, but also showed how we can quickly rationalise new technology into memorable brand activations."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Prototyping with Purpose"
+        },
+        {
+          "_key": "cc600d58059d",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1139282661"
+          }
+        },
+        {
+          "_key": "8d0eb9f43fb3",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "03033ed9c12b",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e50e184c970d",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We believe the future of digital activations lives at the intersection of creativity and cutting-edge technology. It's about crafting physical experiences that carry their own gravity, pulling people into them.\n\nFor us, the physical build and the digital experience should feel inseparable. That\u2019s something we obsess over across all our work.\n\nFor this 80s-inspired activation, we designed a teak-lined CRT surround for the central screen and paired it with a series of repurposed vintage monitors to build out a world that felt familiar, nostalgic, cinematic, and slightly unsettling, just the right tone for a Halloween takeover."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Seamless Storytelling"
+        },
+        {
+          "_key": "f9e09d86aee8",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1139277979"
+          }
+        },
+        {
+          "_key": "b4050daef0b4",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "aspectRatio": 0.5625,
+            "vimeoURL": "https://vimeo.com/1139278516"
+          },
+          "imageRight": {
+            "_type": "image",
+            "aspectRatio": 0.5625,
+            "vimeoURL": "https://vimeo.com/1139294274?share=copy&fl=sv&fe=ci"
+          }
+        }
+      ],
+      "description": "Our AI-powered photo booth isn\u2019t just tech, it\u2019s a glimpse into how we rapidly turn emerging technology into immersive, creative experiences.",
+      "images": [
+        {
+          "_key": "7b55ee50c2b2",
+          "_type": "image",
+          "asset": "/assets/3060ff08c82cbd27c9c2dd5ca568aa2805b4ff08-568x354.png"
+        },
+        {
+          "_key": "55b49681e184",
+          "_type": "image",
+          "asset": "/assets/7057b97f018b84e883b610a3cf1c99bbaabd3c89-568x766.png"
+        },
+        {
+          "_key": "3fba8f864b8e",
+          "_type": "image",
+          "asset": "/assets/1a8e657fd1d3a245ecf665ab87b022799eeaf4dc-568x622.png"
+        },
+        {
+          "_key": "497333bba83b",
+          "_type": "image",
+          "asset": "/assets/acbd24e86799edd630aa8e73b3de3ba28b3c0c33-568x354.png"
+        }
+      ],
+      "order": 7,
+      "services": "Interactive Experience\nAI\n3D Visuals\nMotion Design\nCreative Direction \nUI/UX",
+      "slug": {
+        "_type": "slug",
+        "current": "netflix-face-your-fears-ai-photobooth"
+      },
+      "title": "Face Your Fears\nAI Photobooth",
+      "year": 2025
+    },
+    {
+      "_createdAt": "2025-11-05T11:16:48Z",
+      "_id": "2be3b5b3-3eaf-413a-acbc-18413f563de6",
+      "_rev": "1ppwo3T9rBCSPsmM6ZmVqF",
+      "_system": {
+        "base": {
+          "id": "2be3b5b3-3eaf-413a-acbc-18413f563de6",
+          "rev": "1ppwo3T9rBCSPsmM6ZmAsN"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-02-10T10:00:24Z",
+      "category": [
+        "Interactive",
+        "3D",
+        "Brand",
+        "Game"
+      ],
+      "client": "Heinemann",
+      "collaborators": "Heinemann",
+      "content": [
+        {
+          "_key": "c4200e2e62c4",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133783637?share=copy&fl=sv&fe=ci"
+          }
+        },
+        {
+          "_key": "c9753d3ecfb8",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "0571446be3cd",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ecec301db70f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "In collaboration with Heinemann, we developed \"Ski Masters,\" a retro 1980s-inspired skiing game designed to make their travel retail spaces engaging during the Christmas period. The game offered a playful, low-poly environment that was easy to learn but challenging to master, providing a quick and delightful distraction for holiday travellers."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "TERMINAL VELOCITY"
+        },
+        {
+          "_key": "113dc6593c03",
+          "_type": "bentoRightRow",
+          "largeImage": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133790332?share=copy&fl=sv&fe=ci"
+          },
+          "smallImageBottom": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133783462?share=copy&fl=sv&fe=ci"
+          },
+          "smallImageTop": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133783553?share=copy&fl=sv&fe=ci"
+          }
+        },
+        {
+          "_key": "cce6c5627b5a",
+          "_type": "bentoLeftRow",
+          "largeImage": {
+            "_type": "image",
+            "aspectRatio": 0.5625,
+            "vimeoURL": "https://vimeo.com/1143378304/31887668eb"
+          },
+          "smallImageBottom": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133893249?share=copy&fl=sv&fe=ci"
+          },
+          "smallImageTop": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133783570"
+          }
+        },
+        {
+          "_key": "caedef05bf3d",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133783530"
+          }
+        },
+        {
+          "_key": "80675337a233",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "aspectRatio": 0.5625,
+            "vimeoURL": "https://vimeo.com/1133783671?share=copy&fl=sv&fe=ci"
+          },
+          "imageRight": {
+            "_type": "image",
+            "aspectRatio": 0.5625,
+            "vimeoURL": "https://vimeo.com/1133783693?share=copy&fl=sv&fe=ci"
+          }
+        },
+        {
+          "_key": "84b987882f2e",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "312d1adc1243",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "31b1b4c614fb",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Racing is always more fun with friends. For Skimasters it was important that we developed a gameplay experience that worked for both solo and groups of travellers. With a simple sync moment at the start of the experience players could race down the mountain head to head.  "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "e56d8563d586",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133783603?share=copy&fl=sv&fe=ci"
+          }
+        },
+        {
+          "_key": "d88dcb57b2c8",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133783489?share=copy&fl=sv&fe=ci"
+          }
+        }
+      ],
+      "description": "A retro 1980s inspired skiing game designed to make Heinemann retail spaces more playful and engaging.",
+      "featured": true,
+      "images": [
+        {
+          "_key": "d21375116837",
+          "_type": "image",
+          "asset": "/assets/3f1cf1dd3bf4fb4eb3420683862ab6d0a22687cc-1080x1387.jpg"
+        },
+        {
+          "_key": "fe1e01bfa6d3",
+          "_type": "image",
+          "asset": "/assets/88090b219bf3adc92092462683b90f42d16a2871-1080x608.jpg"
+        },
+        {
+          "_key": "da7310e25c86",
+          "_type": "image",
+          "asset": "/assets/837ef5a6eb4da7d3df919a66f4b6df648412fc4c-1080x1387.jpg"
+        },
+        {
+          "_key": "d05dd1e80d67",
+          "_type": "image",
+          "asset": "/assets/c09e516c2ab5f8413f32d9cbe4675fcecf9fd2d3-1080x944.jpg"
+        }
+      ],
+      "order": 12,
+      "services": "Multiplayer Motion Game\nCreative Direction\n3D Visuals\nMotion Design\nUI/UX\n\n",
+      "slug": {
+        "_type": "slug",
+        "current": "heinemann-skimasters-multiplayer-game"
+      },
+      "title": "Skimasters\nMultiplayer Motion Game"
+    },
+    {
+      "_createdAt": "2025-11-25T15:50:18Z",
+      "_id": "42457cb2-6887-423e-9852-bc1ab4ce2a01",
+      "_rev": "67j8gdM9LsWSf6XyObttvw",
+      "_system": {
+        "base": {
+          "id": "42457cb2-6887-423e-9852-bc1ab4ce2a01",
+          "rev": "E5lNx8gMPU5mplcgc1Gkt3"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-22T16:44:54Z",
+      "category": [
+        "Web/App",
+        "VR/AR",
+        "3D",
+        "Interactive"
+      ],
+      "client": "Hoka",
+      "collaborators": "Hoka",
+      "content": [
+        {
+          "_key": "e806711372a7",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "d8a20f69b428",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a80eafa48f62",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We returned to UTMB for a second year, this time alongside its primary sponsor, HOKA, to build an immersive WebAR and 360 film experience that brought the race closer than ever."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "da9216907466",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "0eacbf18fac1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "At the heart of it was a web-based AR map of the full 170km course. It let fans trace the route, understand the scale of the challenge, and explore key moments along the way. Dotted across the trail, a series of 360\u00b0 interviews and scenes pulled viewers straight into the world of Mont Blanc and into the mindset of some of the sport\u2019s most accomplished ultra athletes."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "0e7d92906407",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140467241"
+          }
+        },
+        {
+          "_key": "ad9bfad33524",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "2695e444e50a",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "186ad122a215",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "With a tight crew, we hiked through three countries across eight days, capturing the race and its landscape in 11K 360\u00b0. UTMB doesn\u2019t give you one type of day. We went from baking heat on exposed climbs to glacier-level cold that bites straight through your layers. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "7fd10a8c66ba",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "186ad122a215",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "That swing is exactly the point, and it\u2019s why we chose the locations we did. We wanted viewers to really feel what makes Ultra Trail du Mont Blanc the crown jewel of the ultra calendar. The variation, the complexity, and the sheer beauty of the terrain all stack up into something that\u2019s bigger than a race. It\u2019s a moving world you have to earn your way through."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "On the mountain"
+        },
+        {
+          "_key": "e3c7851dd422",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1140467286"
+          },
+          "imageRight": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1140467338"
+          }
+        },
+        {
+          "_key": "9a23b2741944",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "de168f97328c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "cf918631083f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Everything was designed to work instantly, in the wild, on a phone. The AR course became the spine of the experience, with 360 moments woven through it so the audience could drop into the environment rather than just watch it from a distance."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e8ed44f58744",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "74656da32c31",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "From there, we kept the interface deliberately quiet. The focus was a frictionless experience where the design almost disappears, leaving room for the mountain and the stories to do the heavy lifting. Simple cues guided people forward, but exploration was always the point, letting users move naturally through the course and feel like they were discovering moments for themselves."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Built for the moment"
+        },
+        {
+          "_key": "a6a461083141",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140467377"
+          }
+        },
+        {
+          "_key": "dd40ac93d92e",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/82083e7b9092d9b5808909a639473180e1937604-2882x1621.png"
+          }
+        },
+        {
+          "_key": "8c47c2eb2051",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1145610047"
+          }
+        },
+        {
+          "_key": "45e008a2823d",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "af5db1c95dd5",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "7eeda3c00ab8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Back at base, the DIALECT team edited, graded, and published content straight into the WebAR experience while the race unfolded. We built a live editing suite on site so as soon as footage came in from the camera team, we could stitch the high-resolution 360 rushes, review and edit, grade, compress, and push it live into the AR experience. It was a full pipeline running in real time, and it only worked if everything worked. No weak links."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "07954de393bc",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "5d5711ed445d",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "It ran as a relay across three teams: a capture crew tracking the course leaders out on the trail, a mobile unit focused on getting content safely back down the mountain, and an edit team set up at the finish line turning it around fast enough for viewers to feel the race unfolding, not being replayed. And when the pace reached historic territory and the elusive 20-hour barrier finally fell, the audience was right there for it."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Live from the trail"
+        },
+        {
+          "_key": "31a1ab19bbed",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1140467207"
+          }
+        }
+      ],
+      "description": "We returned to UTMB for a second year and this time we helped its primary sponsor HOKA continue to lead the pack with an immersive WebAR and 360 video experience.",
+      "images": [
+        {
+          "_key": "de9f713ecdf7",
+          "_type": "image",
+          "asset": "/assets/1bb62d9c661cb1ecc84922bbd2f1c6f0a3d69ec8-284x383.png"
+        },
+        {
+          "_key": "152edf599d19",
+          "_type": "image",
+          "asset": "/assets/29357e795ce99ade6f4ef861bd34c391cc7beceb-284x272.png"
+        },
+        {
+          "_key": "f3d74a897f20",
+          "_type": "image",
+          "asset": "/assets/483ca53e2ba93873df39fcdfa3c74254163d93e4-284x383.png"
+        },
+        {
+          "_key": "de18754c4582",
+          "_type": "image",
+          "asset": "/assets/c9cce103c304d1a2318b540ef4a361ecac226428-284x272.png"
+        }
+      ],
+      "order": 13,
+      "services": "3D Visuals\nWebsite Design\nAR\nUI/UX\nCreative Direction\nMotion Design",
+      "slug": {
+        "_type": "slug",
+        "current": "hoka-utmb-web-ar-experience"
+      },
+      "title": "UTMB\nWeb AR Experience"
+    },
+    {
+      "_createdAt": "2025-12-18T12:14:40Z",
+      "_id": "50d962fd-a89e-461e-8e01-6710a91bd81f",
+      "_rev": "5Vy77jWjOqU6JInFGjevTf",
+      "_system": {
+        "base": {
+          "id": "50d962fd-a89e-461e-8e01-6710a91bd81f",
+          "rev": "tEd8iBKhcj7OcpLBqBlPh1"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-02-18T17:08:10Z",
+      "category": [
+        "Interactive",
+        "Immersive"
+      ],
+      "client": "On Running",
+      "collaborators": "ON Running\nModem: Concept & Direction\nTomorrow Bureau: Content Design\nPhotography: Benoit Floren\u00e7on",
+      "content": [
+        {
+          "_key": "5a9eb1d5a6f1",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/3ad300e2bc14329c542cb386c2c3199681e4c4ae-3648x2052.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "4bf8c943c1e5",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "ec92a5e739d6",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "ced02d77aa08",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We were brought in to support Modem in realising their vision for ON\u2019s Movement Lab in Zurich, working closely to help translate a strong spatial and architectural idea into a living digital layer. Our role sat in service of the wider concept, partnering with Modem to ensure the technology felt intrinsic to the space rather than added onto it. Together, we focused on turning storytelling into something ambient and embedded, where digital moments quietly enhanced the physical experience and helped the fixtures feel like a natural extension of the architecture."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "creating the movement lab"
+        },
+        {
+          "_key": "eafe6aa0a6a4",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/7fe74fcfce2e6949e2e8939fa48593154cd5cc55-1800x3200.png",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/e206fd0ce91d89291ba47339c9e55b2a4f03cea6-1800x3200.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "ba6a12a5c563",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "261c29f29172",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4526111089e9",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "A key area of research and development centred around the idea of digital materiality. We explored how ON\u2019s brand texture and Modem\u2019s design language could meet in a shared visual system that felt tactile, restrained and purposeful. From there, we brought this material to life through interaction, allowing content to respond subtly to presence and touch. The CloudTec table became a focal point of this work, with technology woven directly into its fabric so the interaction felt seamless. Nothing shouted for attention. The digital layer behaved more like a material than a screen, quietly revealing itself through use."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Digital material and interaction"
+        },
+        {
+          "_key": "dcd485e073a8",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1147659521"
+          }
+        },
+        {
+          "_key": "478214cdae7a",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1147659579"
+          },
+          "imageRight": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1147659592"
+          }
+        },
+        {
+          "_key": "d7c8a93576ce",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1147659491"
+          }
+        },
+        {
+          "_key": "f05b9444daa9",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "b800bfe94cf1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "03533f6a5adb",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The second major R&D focus was the control system underpinning the experience. We designed a setup that was flexible, configurable and easy to manage, allowing both Modem and the ON team to make changes without friction. This meant supporting day to day adjustments on the ground while also giving ON\u2019s HQ full visibility and control when needed. The goal was longevity and autonomy, ensuring the system could evolve with the space and remain useful long after installation, without requiring constant technical intervention."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Control systems and flexibility"
+        },
+        {
+          "_key": "757cd127d8ef",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/2b958a8ccf9fc4e16f1c98bc3ca163e3b42a8e7d-1800x1120.png",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1147659556"
+          }
+        },
+        {
+          "_key": "77e340be3b89",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/74c4fd99bf348e00b1bbbcd7078c37b39fbfabea-3648x2052.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "7c2910d9e2ef",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/665cfc8e33b59bf61fc71f1fc4db458db3ff346b-1800x1120.png",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/180f252e29270226cb00f47477a7359b22634574-1800x1120.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "05e5e0c26357",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "2733b1174b4f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "c4386eb5c1fd",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The installation took place overnight inside ON\u2019s Zurich flagship store, under tight time constraints and with no margin for delay. Every element had to come together precisely as planned, from hardware and software through to calibration and testing, all within a live retail environment. Careful preparation and close coordination on site ensured everything launched exactly when promised, allowing the Movement Lab to open seamlessly with the digital experience fully integrated and ready from day one."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Installation and launch"
+        },
+        {
+          "_key": "c30fee58f13f",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/fed949b9f978e3015b2e71fc99d763eb83587495-1800x3200.png",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/d2c17e94df267673e2d70284619ecb9779f0fbfd-1800x3200.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "a71f32f9daf8",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/41a6e8258749c9615d7885ac7bbfe43cacc59978-3648x2052.png",
+            "hasAudio": false
+          }
+        }
+      ],
+      "description": "Developing intrinsic technology for a flagship experience.",
+      "images": [
+        {
+          "_key": "06d1adae5483",
+          "_type": "image",
+          "asset": "/assets/f25087553fc64fd991927a9261908b53911ae786-568x602.png"
+        },
+        {
+          "_key": "55cd84744b9e",
+          "_type": "image",
+          "asset": "/assets/6351956a4f6108d18cb643d9616ee37a916d776f-568x766.png"
+        },
+        {
+          "_key": "e732a43108f0",
+          "_type": "image",
+          "asset": "/assets/e396ff2f7d2548d76181706f2e2ab721383b69af-568x766.png"
+        },
+        {
+          "_key": "bf781ee3cfd6",
+          "_type": "image",
+          "asset": "/assets/b5dcf6d2e5979e30125f35f3ad66312776e88af2-568x602.png"
+        }
+      ],
+      "order": 0,
+      "services": "Development\nR&D\nInstallation\nInteractive Experience\n",
+      "slug": {
+        "_type": "slug",
+        "current": "on-running-cutting-edge-retail-display"
+      },
+      "title": "Where Movement Lives"
+    },
+    {
+      "_createdAt": "2026-01-22T12:19:34Z",
+      "_id": "57abe18a-e494-4b1a-8b17-8f2709fd83b8",
+      "_rev": "n8FhBWize2lYvXeNfprMZa",
+      "_system": {
+        "base": {
+          "id": "57abe18a-e494-4b1a-8b17-8f2709fd83b8",
+          "rev": "aR9nprDubgezqbiAikMBL5"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-23T16:45:38Z",
+      "category": [
+        "Web/App",
+        "3D",
+        "Interactive",
+        "VR/AR"
+      ],
+      "client": "Hoka",
+      "collaborators": "Hoka\nPhoto: Laim Furneaux & Tom Roche",
+      "content": [
+        {
+          "_key": "cd1c6fd0fb62",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "ef7bac6b8022",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "136c64fef8ed",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "UTMB is one of the most demanding endurance races in the world, and the athletes who compete there can feel almost untouchable. Their achievements are extraordinary, but the reality of how they live, train, and prepare is rarely seen. HOKA wanted to open that world up, giving runners and fans a way to experience the lead up to UTMB from the inside."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "272f57ac3fe5",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "b58ee5815ec8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We partnered with HOKA to create an immersive AR experience built around a playful 3D HOKA world, brought to life through rich 360 interviews and captured moments from the athletes\u2019 training camp in Val Thorens. Users could step into the runners\u2019 daily rhythm, from shared meals and recovery sessions to high altitude training across steep, technical terrain, hearing directly from the athletes as they prepared together for one of the toughest races on earth."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "58a842e01b37",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1157172620"
+          }
+        },
+        {
+          "_key": "6ca3616fe139",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "056434758580",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "862e6024f239",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "At the heart of the experience sat a custom 3D world, where the Massif was reimagined through the silhouette of a HOKA shoe. By merging the DNA of product and Mont Blanc, we created a form that felt both familiar and unexpected, grounded in performance while rooted in place."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ef9221bd392c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "211b961a7c72",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Its simplicity was intentional. A reduced, sculptural language gave the experience clarity, speed, and a sense of quiet charm, allowing the world to hold multiple moments, stories, and points of discovery without distraction."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Shaped by the Mountain"
+        },
+        {
+          "_key": "152d969b89c7",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1157177271"
+          }
+        },
+        {
+          "_key": "e81fa039e005",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "003c9e6fc05a",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "235c458e70cd",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The model became a interactive landscape. Users can move around and manipulate it freely in 3D space to explore the terrain through their camera."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "14abfbac087c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "235c458e70cd",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Interactive hotspots invited deeper exploration tapping an area of interest seamlessly transported users into embedded 360\u00b0 video content, shifting perspective from a tabletop model to a full-scale, immersive view of Mont Blanc itself."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "A World in Motion"
+        },
+        {
+          "_key": "cce01edefbd3",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1157259138"
+          }
+        },
+        {
+          "_key": "1dc6bcba9a00",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "asset": "/assets/7b9e6858c3c52d142c384a7cd65423c2bb697975-1920x1080.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "e104044c1521",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "ee396f33625b",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "81877325a8e1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Planet HOKA was illustrated as a living world, rich with small, deliberate details. From stylised portraits of the athletes themselves to the chalet, the mountain paths, and the subtle signs of life across the landscape, every element was designed with intention. Nothing existed purely as decoration. Each detail helped the world feel active, inhabited, and in motion, rewarding curious users who took the time to explore and notice what was happening beyond the obvious."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Detail Worth Discovering"
+        },
+        {
+          "_key": "b79ac8af0cd9",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/fe9c41259d0a66246e6443eab0a95f96288997db-1920x1080.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "db87ebc9dd27",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1157177325"
+          }
+        },
+        {
+          "_key": "26e9b960c4c1",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/a525b3f53ad66f3b2723aaa131c60cb56c2a3366-1920x1079.png",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/eb72bac57b96e5b3d8d220e28122441b2b2c62a9-1920x1080.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "6bd85b6501a8",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/ced48c96a272edc2572b7fb22996eda5c7c8ce5e-1920x1080.png",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/cc412d2f47a487d374e67306ff8695bf80a9080b-1920x1079.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "4fa5040ee1cd",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "58bc9df9fcbf",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "09f1b05534bc",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "All 360\u00b0 video content was captured on location by Studio Dialect in the Mont Blanc region, filmed in the heart of the UTMB environment. Working at high altitude and across long, demanding routes, we followed the athletes through real training conditions, grounding the AR experience in authentic places, weather, and terrain."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "cb9dff6e46b6",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "fd277f16ac90",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "By pairing documentary style capture with handcrafted 3D storytelling, the experience bridged digital exploration and real world performance. Immersive 360 interviews and training moments sat inside a playful, spatial AR environment, allowing users to move between landscape, story, and athlete with a sense of presence that mirrored life on the mountain."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Documenting Performance"
+        },
+        {
+          "_key": "c6dbd69d271b",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/2cfa4b1d2b8d7d8e998d338b1fcda9d98982bcfd-1920x1080.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "e5e9fe782631",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/c00749ff9a84aa1acb364ecb8f8186be27f2a583-900x1080.png",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/ac16db6d3648ddc250202953a974657571a9e1e4-900x1080.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "ba887f9e0f36",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/a3eeda11c1e0332fc72aa23fbbcad9303d9f6b1d-900x1080.png",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/73fc7d741ca53d808877736283448b1a1fe0f8bf-900x1080.png",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "2cb6db694453",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1157173270"
+          }
+        },
+        {
+          "_key": "d3f5e8a33b71",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/18cc7b89e7156f55d01145ab7ef4813ab3b6f579-1920x1080.png",
+            "hasAudio": false
+          }
+        }
+      ],
+      "description": "We partnered with HOKA to create an immersive AR experience that brings the scale and spirit of UTMB to life.",
+      "images": [
+        {
+          "_key": "986697b2fa2c",
+          "_type": "image",
+          "asset": "/assets/f515dcd06547ab068280a64fd69194ecff429a61-284x319.png"
+        },
+        {
+          "_key": "01af6746d3bd",
+          "_type": "image",
+          "asset": "/assets/cd0c940f40d3795e59133db2659480d1e8b4f8bb-284x214.png"
+        },
+        {
+          "_key": "0ddc2724ef1b",
+          "_type": "image",
+          "asset": "/assets/7302a2ad7f231dd30404433b7aa27404f244be1d-284x383.png"
+        },
+        {
+          "_key": "358b881920e9",
+          "_type": "image",
+          "asset": "/assets/b38081d21c23c44c299dd0aca6473414852a758e-284x319.png"
+        }
+      ],
+      "order": 5,
+      "services": "3D Visuals\nWebsite Design\nAR\n360 Video\nUI/UX",
+      "slug": {
+        "_type": "slug",
+        "current": "hoka-utmb-base-camp-web-ar-experience"
+      },
+      "title": "UTMB Base Camp\nWeb AR Experience"
+    },
+    {
+      "_createdAt": "2025-11-27T17:22:01Z",
+      "_id": "60d590da-a1a5-4d3a-b6cf-3f1a575fbe7f",
+      "_rev": "Tvc9WUKkpsQmFvrMlxnaub",
+      "_system": {
+        "base": {
+          "id": "60d590da-a1a5-4d3a-b6cf-3f1a575fbe7f",
+          "rev": "BF910uQf5ED7L4mtNTqJsr"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2025-12-12T16:07:33Z",
+      "category": [
+        "Web/App",
+        "Brand"
+      ],
+      "client": "Squatwolf",
+      "collaborators": "Squatwolf",
+      "content": [
+        {
+          "_key": "cb1fdb53ca94",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "b9279623621e",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "0b286dd24aa5",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We partnered with Squatwolf to reimagine the core of their digital world, from the website to the app. What began as a redesign grew into a complete rethink of how the brand expresses itself online. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "5eee49304864",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "0b286dd24aa5",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Working closely with their internal team, we shaped a fresh digital language and built destinations that feel true to their ambition and ready for the momentum ahead."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "c10e2279fd67",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1141195043"
+          }
+        },
+        {
+          "_key": "f797456cee43",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1145596111"
+          }
+        },
+        {
+          "_key": "be6ea36a9417",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141195078"
+          },
+          "imageRight": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141195094"
+          }
+        },
+        {
+          "_key": "50878b521e23",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141195811"
+          }
+        },
+        {
+          "_key": "25d2c8bf2cb7",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141195017"
+          }
+        },
+        {
+          "_key": "acef5df30d6530b0697896dbb8bcd3aa",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "b9279623621e",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "0b286dd24aa5",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Part of our goal for the new Squatwolf digital experience was to create an app that was as experiential as the website. With that in mind we design the desktop, mobile and app versions of the website side by side to ensure the experience is cohesive across all platforms. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Website & App"
+        },
+        {
+          "_key": "4a9f8c8973bb",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1145592918"
+          },
+          "imageRight": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1145592889"
+          }
+        },
+        {
+          "_key": "2a789082196e",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1145598521"
+          }
+        },
+        {
+          "_key": "c7928d80c341",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "a5da42599f8c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "428a7f793e0d",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "To ensure that the digital experience is maintained for years to come, we developed an in depth style guide for the Squatwolf's internal team that demonstrated our photography, graphic and layout styling direction."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Style Guide"
+        },
+        {
+          "_key": "d4a9eae77027",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141194970"
+          }
+        }
+      ],
+      "description": "We developed a complete app and website experience for Squatwolf.",
+      "images": [
+        {
+          "_key": "5058c03c34a6",
+          "_type": "image",
+          "asset": "/assets/166966f81255fe122181778d0faf612a3e9e09bf-284x240.png"
+        },
+        {
+          "_key": "61e770df112a",
+          "_type": "image",
+          "asset": "/assets/5f9e148a326237201f4003a4d6408ce36248885a-284x383.png"
+        },
+        {
+          "_key": "9c2e69565f0d",
+          "_type": "image",
+          "asset": "/assets/991bfdefb189b2f543eb227b637439e8b426b9a9-284x250.png"
+        },
+        {
+          "_key": "2c85472c9fcf",
+          "_type": "image",
+          "asset": "/assets/aba356402b7f45f7474c231f33ed0acdc5445217-284x383.png"
+        }
+      ],
+      "order": 2,
+      "services": "Creative Direction\nInteractive Experience\nMotion Design\nUI/UX\nWebsite Design",
+      "slug": {
+        "_type": "slug",
+        "current": "squatwolf-web-and-app-reimagining"
+      },
+      "title": "Web and App Reimagining "
+    },
+    {
+      "_createdAt": "2025-11-25T12:53:07Z",
+      "_id": "6783be3c-a0de-4ba5-84e7-c8e3b9ea8cc5",
+      "_rev": "rEuNywlgKalgAKEt3Wmpp6",
+      "_system": {
+        "base": {
+          "id": "6783be3c-a0de-4ba5-84e7-c8e3b9ea8cc5",
+          "rev": "E5lNx8gMPU5mplcgcJPxHl"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-14T09:05:10Z",
+      "category": [
+        "Web/App",
+        "Interactive",
+        "3D",
+        "Immersive"
+      ],
+      "client": "Nike",
+      "collaborators": "Nike\nInitiative\nDooh.com",
+      "content": [
+        {
+          "_key": "ba2c32b93e72",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "925021e202ce",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "6d0fac75d07a",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Nike asked us to create a bespoke fully interactive anamorphic billboard for the launch of their \u2018big kids\u2019 Nike Air Max TW launch on AMD \u201823."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "f9e958f3f811",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "6d0fac75d07a",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Our activation asked our audience to answer questions about their style, their passion and their taste in music. The results were delivered by a series of generative animations that allowed each user experience to be both spectacular and unique."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "1883445c82b6",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "6d0fac75d07a",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Built in Unity and WebGL we created ultra high detailed 3D models of each version of the release along with a series of \u2018personality\u2019 animations."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "3a89c5799a3f",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/1e51c8381ac408198e4bb1d3b1e3c41911469fdf-3840x2160.png"
+          }
+        },
+        {
+          "_key": "d6999f95a570",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140404178"
+          }
+        },
+        {
+          "_key": "412861d4f0b2",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1140404232"
+          }
+        },
+        {
+          "_key": "026c9e272529",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/9220500a9c5d07e41525cffcf5580ec8581b1b52-2882x1202.png"
+          }
+        },
+        {
+          "_key": "44f5541cae7f",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1140404248"
+          }
+        },
+        {
+          "_key": "a439240d3a68",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140404204"
+          }
+        }
+      ],
+      "description": "We developed a prototype for real-time interactive 3D. It caught the attention of the Nike team just ahead of Nike Air Max Day (AMD).",
+      "images": [
+        {
+          "_key": "fb8af6fab9ff",
+          "_type": "image",
+          "asset": "/assets/22e4a00096b9e659270b89f2560a8d3441806dc4-284x212.png"
+        },
+        {
+          "_key": "bf1158f1128b",
+          "_type": "image",
+          "asset": "/assets/995a4f05e75475302cef48551ca8b78a5edb8ed4-284x326.png"
+        },
+        {
+          "_key": "607bf092857c",
+          "_type": "image",
+          "asset": "/assets/aa56e27d5d8ab8c999bf068909ce703f08e552c9-284x177.png"
+        },
+        {
+          "_key": "ebf70b82525a",
+          "_type": "image",
+          "asset": "/assets/947ab879b78d0ddea5a2b42bbfb83239d44432a1-284x326.png"
+        }
+      ],
+      "order": 1,
+      "services": "3D Visuals\nInteractive Experience\nUI/UX\nCreative Direction\n",
+      "slug": {
+        "_type": "slug",
+        "current": "nike-interactive-amd"
+      },
+      "title": "Air Max Day\nInteractive"
+    },
+    {
+      "_createdAt": "2025-11-05T16:46:09Z",
+      "_id": "6b564c1e-707f-4ae0-a8fe-7a90497e46dc",
+      "_rev": "aR9nprDubgezqbiAibhoON",
+      "_system": {
+        "base": {
+          "id": "6b564c1e-707f-4ae0-a8fe-7a90497e46dc",
+          "rev": "4nwht5g0fBSRMmju45Myw5"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-22T16:57:17Z",
+      "category": [
+        "Web/App",
+        "VR/AR",
+        "3D",
+        "Brand",
+        "Game"
+      ],
+      "client": "Heinemann",
+      "collaborators": "Heinemann",
+      "content": [
+        {
+          "_key": "960e72f09a81",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133897937?share=copy&fl=sv&fe=ci"
+          }
+        },
+        {
+          "_key": "c012465ac5aa",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "353e80c9c6d0",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "8cfb47014319",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Blossom and Bloom grew from a simple thought. Even in the busiest places, there is room for a moment of love. For Mother\u2019s Day, we created an AR experience that scattered delicate blossoms throughout airport halls across Europe, inviting travellers to wander, collect and shape their own digital bouquet. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "a3c6f8c6801f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "8cfb47014319",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Each arrangement became a personalised AR card they could send on to someone special. A gentle interruption to the noise of travel."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "f3e3c8271b11",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133784000"
+          }
+        },
+        {
+          "_key": "908e2967e72c",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133784111"
+          },
+          "imageRight": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133783972?share=copy&fl=sv&fe=ci"
+          }
+        },
+        {
+          "_key": "6542ca3079a5",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "0b692e6c4c63",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "1eb9f0f3b21d",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We built a procedural system that generated blossoms in endless variations, so every bouquet felt uniquely personal. Each flower carried its own subtle shifts in shape, colour and movement, giving people the sense that they were crafting something truly theirs. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "f74b7ade4fb6",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "1eb9f0f3b21d",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The system was designed to feel light and elegant, almost effortless, even though a lot of care sat under the surface. It let travellers create a small moment of beauty that couldn\u2019t be repeated, a personalised gesture carried across borders."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Blossoms that belong only to you"
+        },
+        {
+          "_key": "c5f657d48518",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133784034"
+          }
+        },
+        {
+          "_key": "abf15f409627",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133899313?share=copy&fl=sv&fe=ci"
+          },
+          "imageRight": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133899468"
+          }
+        },
+        {
+          "_key": "589a8f78c2ea",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1133791338"
+          }
+        }
+      ],
+      "description": "A seasonal AR moment designed to bring a little softness into the rush of travel.",
+      "featured": true,
+      "images": [
+        {
+          "_key": "49179ec94f45",
+          "_type": "image",
+          "asset": "/assets/4e59b3b31536429fcb1f1e6cb96c973a077c593d-1080x1387.jpg"
+        },
+        {
+          "_key": "40b3c943129f",
+          "_type": "image",
+          "asset": "/assets/e47a2ac32d0b0de8fa429315b03cba2a3201784a-1080x889.jpg"
+        },
+        {
+          "_key": "83801860e4d3",
+          "_type": "image",
+          "asset": "/assets/94ce5129cfabcd0a3afc3aa1a02d6d0311ff1501-1080x1387.jpg"
+        },
+        {
+          "_key": "b69506eea96c",
+          "_type": "image",
+          "asset": "/assets/f5882658c03c0034d2cd47dbb5c81cac013e85ba-1080x889.jpg"
+        }
+      ],
+      "order": 9,
+      "services": "Creative Direction\nInteractive Experience\nMotion Design\nUI/UX\nWebsite Design\nAR",
+      "slug": {
+        "_type": "slug",
+        "current": "heinemann-blossom-and-bloom-ar-experience"
+      },
+      "title": "Blossom & Bloom\nAR Experience"
+    },
+    {
+      "_createdAt": "2025-11-25T10:14:26Z",
+      "_id": "885ba00e-bddd-414f-a7d0-c3721c040809",
+      "_rev": "gNMLBNxa1I7GqOwFAZpxoM",
+      "_system": {
+        "base": {
+          "id": "885ba00e-bddd-414f-a7d0-c3721c040809",
+          "rev": "gNMLBNxa1I7GqOwFAZpiD4"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-19T14:54:03Z",
+      "category": [
+        "Web/App",
+        "3D",
+        "Interactive",
+        "Immersive",
+        "DOOH",
+        "Game"
+      ],
+      "client": "Coca-Cola",
+      "collaborators": "Coca-Cola\nEssence Mediacom\nOcean Outdoor\nDooh.com",
+      "content": [
+        {
+          "_key": "ecb1c662e7e5",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1140381300"
+          }
+        },
+        {
+          "_key": "84e0dd0f9251",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "83be7dd35496",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "6ed0c4cc23ec",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Built for the world\u2019s most famous curved screen, "
+                },
+                {
+                  "_key": "bfd1b1257a2b",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "#TakeATaste"
+                },
+                {
+                  "_key": "6719343bd78e",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " turned "
+                },
+                {
+                  "_key": "84211af0f655",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Piccadilly Lights"
+                },
+                {
+                  "_key": "ff52988065dd",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " into an interactive anamorphic moment that felt like it broke the surface of the city. Coke Zero\u2019s "
+                },
+                {
+                  "_key": "aa72ba6da91b",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "\u201cBest Coke Ever\u201d"
+                },
+                {
+                  "_key": "e276c8b7fbf3",
+                  "_type": "span",
+                  "marks": [],
+                  "text": " platform became something you could stop for, lean into, and take part in, right in the middle of Piccadilly Circus."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "8e6e94cf0ea8",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "c706e1c3c152",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "From that hero moment, the campaign expanded across a massive network of "
+                },
+                {
+                  "_key": "a1969fee29bd",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "digital six-sheets"
+                },
+                {
+                  "_key": "23612dcbe800",
+                  "_type": "span",
+                  "marks": [],
+                  "text": ", rolling out to thousands of locations. Each placement carried a little piece of the same wonder, and introduced a simple hint of magic through "
+                },
+                {
+                  "_key": "c0e1be0853f3",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Augmented Reality"
+                },
+                {
+                  "_key": "f3530a6e85ab",
+                  "_type": "span",
+                  "marks": [],
+                  "text": ". People could reach in, grab a can, and redeem it directly from the six-sheet, turning everyday media into a small, surprising reward in the palm of your hand."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Capturing the heart of London"
+        },
+        {
+          "_key": "d6e0940988fd",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140352079"
+          }
+        },
+        {
+          "_key": "66a8a2e9dc34",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1140386885?share=copy&fl=sv&fe=ci"
+          }
+        },
+        {
+          "_key": "075a287dd35c",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "asset": "/assets/0b453e1ab612704c02edd9b0cc74ccbc6675d434-2048x1144.jpg"
+          }
+        },
+        {
+          "_key": "e6af9b870d3b",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140352100"
+          }
+        }
+      ],
+      "description": "#TakeATaste a large-scale, epic interactive anamorphic experiences at Picadilly Lights coupled with a AR handoff and reward. ",
+      "images": [
+        {
+          "_key": "6e2fa8bceaf6",
+          "_type": "image",
+          "asset": "/assets/24c0da13faec97d17a9313f2da79c50af7430292-284x364.png"
+        },
+        {
+          "_key": "8a309543c3bf",
+          "_type": "image",
+          "asset": "/assets/a4e24370ec53d450cc6d912b4119e21e8d128dd3-284x272.png"
+        },
+        {
+          "_key": "4383268309b1",
+          "_type": "image",
+          "asset": "/assets/e7f2805333b481a0792c7552ed5fe752e17ef081-284x364.png"
+        },
+        {
+          "_key": "7125da60783a",
+          "_type": "image",
+          "asset": "/assets/9af54778d93fd028bd057bcf2d05561583fb6296-284x272.png"
+        }
+      ],
+      "order": 3,
+      "services": "Creative Direction\nInteractive Experience\nMotion Design\nUI/UX\nWebsite Design\nMotion Design",
+      "slug": {
+        "_type": "slug",
+        "current": "cocacola-coke-zero-take-a-taste-interactive"
+      },
+      "title": "Coke Zero\nInteractive DOOH"
+    },
+    {
+      "_createdAt": "2025-11-28T17:24:52Z",
+      "_id": "8d2844b2-c3c5-4c91-a878-52bf26d55aee",
+      "_rev": "n8FhBWize2lYvXeNfes1IG",
+      "_system": {
+        "base": {
+          "id": "8d2844b2-c3c5-4c91-a878-52bf26d55aee",
+          "rev": "MeiQr6EQ66PyLoyyHFY7xw"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-22T16:57:36Z",
+      "category": [
+        "3D"
+      ],
+      "client": "Breitling",
+      "collaborators": "Breitling\nCheckland Kindleysides",
+      "content": [
+        {
+          "_key": "3f81a54f95cf",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1141484544"
+          }
+        },
+        {
+          "_key": "88e6e035ab0e",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "d400c1d193a2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d26acca08932",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Breitling\u2019s Navitimer carries aviation in its DNA, not as a theme, but as a working language, measurement, navigation, precision. In partnership with Checkland Kindleysides, we set out to translate that into motion."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "5fb8be5882c8",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "5862590d5554",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We treated the watch like an instrument to be unfolded. Details became geometry. Mechanisms became rhythm. From there, we pulled in the visual poetry of vintage flight navigation charts: flowing lines, plotted paths, graceful arcs that feel both technical and human."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Precision as a Visual Language"
+        },
+        {
+          "_key": "c1e13a0280a9",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1141484626"
+          },
+          "imageRight": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1141484767"
+          }
+        },
+        {
+          "_key": "9d8e10539b38",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "de657f545230",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "71b78d5c7ecc",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The result is a set of animations that sit somewhere between blueprint and spectacle: expressive, meticulous, and quietly powerful. A holographic centrepiece for retail, designed to land like a jewel, then keep revealing its depth the longer you look."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "A Holographic Signature"
+        },
+        {
+          "_key": "6717e4af21e6",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141486723"
+          }
+        },
+        {
+          "_key": "7254601f68e1",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1141484809"
+          },
+          "imageRight": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1141484831"
+          }
+        },
+        {
+          "_key": "676f077d2aeb",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141484879"
+          }
+        }
+      ],
+      "description": "Known for their precision, innovation, and deep roots in aviation, we developed a series of detailed 3D animations for Breitling.",
+      "images": [
+        {
+          "_key": "9a83e35cc825",
+          "_type": "image",
+          "asset": "/assets/7c4ae2937612c732fd9d864466349227f99418af-568x544.png"
+        },
+        {
+          "_key": "f8590e3206fb",
+          "_type": "image",
+          "asset": "/assets/61aa79d3ee40f7110cb58c45c30151026a6b29ff-568x650.png"
+        },
+        {
+          "_key": "4a14699968c5",
+          "_type": "image",
+          "asset": "/assets/e4c3b413151f75be3f643b135c0fcf471689dede-568x350.png"
+        },
+        {
+          "_key": "cd1a083b79e6",
+          "_type": "image",
+          "asset": "/assets/5e88c278f7ed7f8c0422a21acb0922c5ff66fbb6-568x766.png"
+        }
+      ],
+      "order": 11,
+      "services": "3D Visuals\nMotion Design\nAudio Design\nCreative Direction",
+      "slug": {
+        "_type": "slug",
+        "current": "breitling-3d-holograms"
+      },
+      "title": "Time Takes Flight"
+    },
+    {
+      "_createdAt": "2026-01-09T10:29:35Z",
+      "_id": "aa9542c9-97c7-4225-a0ec-47dddb8180f9",
+      "_rev": "67j8gdM9LsWSf6XyObusJw",
+      "_system": {
+        "base": {
+          "id": "aa9542c9-97c7-4225-a0ec-47dddb8180f9",
+          "rev": "NtBhCwnfEBhyk53xRwY837"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-22T16:57:08Z",
+      "category": [
+        "Immersive",
+        "3D",
+        "Game",
+        "Interactive"
+      ],
+      "client": "Adidas",
+      "collaborators": "Adidas\nCheckland Kindleysides",
+      "content": [
+        {
+          "_key": "15a4b3410bc5",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1152834988"
+          }
+        },
+        {
+          "_key": "e04b3bd8c5bb",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "8ee4f60fbbed",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "b2d913605c3f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "In the lead-up to the Women\u2019s World Cup, adidas transformed their London Flagship into a launch arena for X Crazyfast. Built around the idea of \u201cunexpected speed\u201d, the space needed to feel like football at full tempo: loud, reactive, always in motion."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "83dc4fa48d00",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "46bf415312ed",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Working alongside longtime partners Checkland Kindleysides, we helped turn the concept into something you could feel in your chest. We created a suite of textural motion graphics that wrapped the store in campaign energy, built a custom light installation that responded to the flow of people through the space, and designed and installed an esports zone that pushed the launch into mixed-reality competition. The result was a retail takeover with an adrenaline-filled atmosphere, part product launch, part theatre of sport."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Theatre of speed for the Women\u2019s World Cup"
+        },
+        {
+          "_key": "a78c797865ce",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/d28243fe8b210ee0f9675362cbd2efe0d7e4fa30-2350x1321.webp",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "9a2aab6eb68d",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "ea8eda8c725a",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "a9d43caf87ae",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We developed a set of bespoke, textural animations that carried the campaign language across the flagship environment. These weren\u2019t just \u201cscreen content\u201d. They were designed to behave like a living layer over the architecture, adding rhythm, pace, and pressure from every angle."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "203993fc2628",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d4dd5846696b",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "498a6d81b91f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d0cefec7e8fa",
+                  "_type": "span",
+                  "marks": [
+                    "strong"
+                  ],
+                  "text": "Reactive light installation"
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "a1481c14f023",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d4881c87acd0",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "To keep the space feeling alive, we built a custom lighting feature that responded to movement in the environment. As footfall built, the installation shifted with it, turning the crowd itself into part of the experience and keeping energy levels high throughout the day."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Speed, Made Physical"
+        },
+        {
+          "_key": "fd3e2c5ecb1b",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/74118c941244f1744bd55a60e2e2c74344afa8c2-2560x1707.jpg",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/fb5bee5d56014ce43d9093ec4a14bd6a3586e8ef-2350x1321.webp",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "8735770c69cb",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "2086d554f988",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "2f621ece9f3b",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "At the centre of the activation was a dedicated esports zone, built for fast play, quick turnarounds, and real spectator energy. The experience blended physical and digital layers into a gamified competition, with X Crazyfast as the ultimate prize. It gave the launch a clear challenge mechanic, a reason to stick around, and a way for visitors to win the product through performance rather than just seeing it on display."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "A Theatre of Acceleration"
+        },
+        {
+          "_key": "0e7eb66760db",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/09d6286feb0ae823474ae59ba77b6074157a07d0-2350x1321.webp",
+            "hasAudio": false
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/06036e8ec09c6c16026cee2f4ae88628386c51e7-2350x1321.webp",
+            "hasAudio": false
+          }
+        },
+        {
+          "_key": "9395278614f4",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/7a7f9f1325eaabd1546d39db0235902185e35401-2560x1804.jpg"
+          }
+        }
+      ],
+      "description": "Mixed reality theatre of speed for the Women\u2019s World Cup. In the lead-up to the Women\u2019s World Cup, adidas transformed their London Flagship into a launch arena for X Crazyfast.",
+      "images": [
+        {
+          "_key": "f11379ad8ac3",
+          "_type": "image",
+          "asset": "/assets/caa4a5ceb28af9e5beea6bff40b5791b6a6b0346-1946x1080.png"
+        },
+        {
+          "_key": "f2f9dcb5e72e",
+          "_type": "image",
+          "asset": "/assets/754f7e1286380d4b8316db2373659f4411d6f8af-1144x1672.png"
+        },
+        {
+          "_key": "d203dcfa924d",
+          "_type": "image",
+          "asset": "/assets/0df7bea1d78ff22de7ae81fbf7e218e9a8661e42-2104x1664.png"
+        },
+        {
+          "_key": "07e400e23f7b",
+          "_type": "image",
+          "asset": "/assets/a2c83d0128a9757f0edec6bbb602e11fdac2432d-2015x1655.png"
+        }
+      ],
+      "order": 6,
+      "services": "3D Visuals\nMotion Design\nImmersive",
+      "slug": {
+        "_type": "slug",
+        "current": "adidas-x-crazyfast-london"
+      },
+      "title": "X Crazyfast"
+    },
+    {
+      "_createdAt": "2025-10-13T17:33:29Z",
+      "_id": "bb5783f8-bdcb-45a0-84b7-4c8fe5111d39",
+      "_rev": "fScQ7snoE2r9n7mhmDrDST",
+      "_system": {
+        "base": {
+          "id": "bb5783f8-bdcb-45a0-84b7-4c8fe5111d39",
+          "rev": "DCKAUPmCmLW4kbXeHwkZwh"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2025-12-11T10:55:29Z",
+      "category": [
+        "3D",
+        "Immersive",
+        "Interactive"
+      ],
+      "client": "McLaren",
+      "collaborators": "Mclaren\nThe Calling",
+      "content": [
+        {
+          "_key": "509eee48a2cf",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1131720354?share=copy&fl=sv&fe=ci"
+          }
+        },
+        {
+          "_key": "3d29cde6a71a",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "63e6cfdc252c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "13599811235f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "When The Calling approached us to help orchestrate McLaren\u2019s big moment in Korea, we knew it had to be something special. They were unveiling a special edition of the Artura Spider at an ultra-exclusive red carpet event, tailored just for McLaren\u2019s UHNW audience. The goal was to reintroduce McLaren to the region and bring the excitement and prestige of the brand to life in a way that felt as dynamic as the car itself."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "100b3c9de6f7",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "13599811235f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Inside the 3 week deadline we delivered a 90 second film and stills along with a large scale interactive installation from concept to live."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "vision meets velocity"
+        },
+        {
+          "_key": "41867abfa2e8",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1131755759?fl=tl&fe=ec"
+          }
+        },
+        {
+          "_key": "bd8463fd02a1",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1131756105?fl=tl&fe=ec"
+          },
+          "imageRight": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1131756196?fl=tl&fe=ec"
+          }
+        },
+        {
+          "_key": "70254c039056",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1131767290?fl=tl&fe=ec"
+          }
+        },
+        {
+          "_key": "df42e2400b4e",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "bb8cf75ef6e4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "7c80b23723c9",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "High-resolution, finely detailed stills were crafted with a cinematic grade as part of the project. From 3D through to compositing and final grading, every detail was considered to ensure the printed images captured the imagination of a passing audience."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Cinematic Retouch & Grade"
+        },
+        {
+          "_key": "a08e50eb8c27",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "asset": "/assets/13b769d3d5cf1aa82b108f54a1fde788ada3772e-3712x2088.png"
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/db9d61f6cd2d0fcee14b09497095700e04c66148-3712x2088.png"
+          }
+        },
+        {
+          "_key": "21435de9d9af",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/950a6df5cb3ce704489cc2df2f17cc86513707e1-3712x2088.png"
+          }
+        },
+        {
+          "_key": "1b58c8e210ec",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1131756425?fl=tl&fe=ec"
+          }
+        },
+        {
+          "_key": "75deb6230ffb",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "a69051efaabe",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "701e5260c4fa",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "As we brought the McLaren experience to life, we drew deep inspiration from Korea\u2019s rich cultural landscape. The delicate beauty of cherry blossoms and the timeless elegance of Seoul\u2019s architecture, from its historic quarters to its modern skyline, all flowed together into our creative framework. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "2a51c6ff8613",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "701e5260c4fa",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We wanted every touchpoint to echo that sense of place, from a gesture-based interactive moment where guests could engage with digital cherry blossoms to the 3D animations that framed the entire experience. It all came together to create something that felt authentically Korean and unmistakably McLaren."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "A Cultural Canvas"
+        },
+        {
+          "_key": "1c36a5de2c34",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1131756276?fl=tl&fe=ec"
+          }
+        },
+        {
+          "_key": "a4ca1311402b",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "e238cc9a5101",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "52496b2f7caf",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "What made the experience truly magical was the way we wove in a sense of playful elegance. Using Unity, we created a generative system that brought a murmuration of digital cherry blossoms to life. These blossoms echoed the silhouette and graceful lines of the Artura Spider, and as guests moved through the space, they could interact with this virtual flurry. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "16ebd71d1c6c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "52496b2f7caf",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "It was a moment of quiet, personal delight before the big reveal, an elegant and almost whimsical prelude that made the entire event feel that much more personal and memorable."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Playful Elegance"
+        },
+        {
+          "_key": "a97f47d8d312",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1131756026?fl=tl&fe=ec"
+          },
+          "imageRight": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1131756066?fl=tl&fe=ec"
+          }
+        },
+        {
+          "_key": "29921f014cad",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1131756355?fl=tl&fe=ec"
+          }
+        },
+        {
+          "_key": "ee24382d4a70",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "8f747ae5844f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "97880528e484",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "In the end, the event unfolded as a private showcase for a select circle of Seoul\u2019s most influential and ultra-high-net-worth guests. They were the first to witness the Korea-inspired colorways of the Artura Spider, making the entire evening not just a brand statement but a truly unforgettable experience."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "a milestone event - EVENT"
+        },
+        {
+          "_key": "3441d2c85556",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1131756307?fl=tl&fe=ec"
+          }
+        },
+        {
+          "_key": "414f460ab75f",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1131762381?fl=tl&fe=ec"
+          }
+        },
+        {
+          "_key": "3e705018111f",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "aspectRatio": 0.5625,
+            "vimeoURL": "https://vimeo.com/1131771737?fl=tl&fe=ec"
+          },
+          "imageRight": {
+            "_type": "image",
+            "asset": "/assets/bdd6247ad8b3c6ce241f2d4bf5bed2194bd3029e-2160x2160.png"
+          }
+        },
+        {
+          "_key": "c7a9066dffe4",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1131762381?fl=tl&fe=ec"
+          }
+        }
+      ],
+      "description": "Reintroducing McLaren to South Korea and bringing the excitement and prestige of the brand to life in a way that felt as dynamic as the car itself.",
+      "featured": true,
+      "images": [
+        {
+          "_key": "62fc111545b3",
+          "_type": "image",
+          "asset": "/assets/ca70c29618cf71c4bb8707f83c45bd9d668eaf01-284x160.png"
+        },
+        {
+          "_key": "b625d7461d84",
+          "_type": "image",
+          "asset": "/assets/475fcb8ff65b013faee2bba2c3f9226ef3bd7314-284x272.png"
+        },
+        {
+          "_key": "58ba1cade91c",
+          "_type": "image",
+          "asset": "/assets/719f0b9428b36dd458722e2ae29d27471512354e-284x177.png"
+        },
+        {
+          "_key": "d1aaa3568a94",
+          "_type": "image",
+          "asset": "/assets/17bf863659b28b7e73d020b2b574922560ace3dc-284x272.png"
+        }
+      ],
+      "mainImage": {
+        "_type": "image",
+        "alt": "Manchester"
+      },
+      "order": 4,
+      "services": "Creative Direction\n3D Visuals\nMotion Design\nAudio Design\nInteractive Experience\nAudio Design",
+      "slug": {
+        "_type": "slug",
+        "current": "mclaren-artura-spider-s-korea-launch-event"
+      },
+      "title": "Artura Spider\nS.Korea Launch Event",
+      "year": 2025
+    },
+    {
+      "_createdAt": "2025-11-25T12:08:51Z",
+      "_id": "cee35b49-857d-455e-9533-6bb65ee42ea4",
+      "_rev": "67j8gdM9LsWSf6XyObus66",
+      "_system": {
+        "base": {
+          "id": "cee35b49-857d-455e-9533-6bb65ee42ea4",
+          "rev": "rEuNywlgKalgAKEt3WhhSO"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-22T16:57:01Z",
+      "category": [
+        "3D",
+        "DOOH"
+      ],
+      "client": "Google",
+      "collaborators": "Google\nDooh.com\nAnomaly",
+      "content": [
+        {
+          "_key": "8c8589c9f6f2",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "953ee2d619cb",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d284507d9efa",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "A milestone moment for Google as they introduced their next evolution in phone technology, the Pixel Fold."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "a4234088145c",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d284507d9efa",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Working in partnership with Anomaly, we created an anamorphic installation that captured attention while still honouring the detail, craft and clarity of the product itself."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "b483848044ad",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "d284507d9efa",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We developed two scenes that focused on simple, everyday moments, each designed to show how the Fold\u2019s expanded screen transforms the act of capturing the world. The larger canvas allowed each scene to break beyond the frame, immersing viewers and giving them a true sense of what makes the Fold so striking."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "f97044f1bdb3",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140389171"
+          }
+        },
+        {
+          "_key": "bf7794c06a2e",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1144555812"
+          }
+        },
+        {
+          "_key": "adb8d7bb443b",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "f03c477a1a68",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f494dfa1ee55",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "One of the hero moments in the launch featured a chameleon character created to embody both the richness of the Fold\u2019s display and the adaptability of the device itself. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "353e7f1f9ac9",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f494dfa1ee55",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "As the phone opens, the chameleon emerges from the screen with a fluid, playful movement that reflects how naturally the Fold shifts between modes. We built the character with a high level of detail, from the subtle shifts in colour to the texture of its skin and the way light moves across its body. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "fdf188287cc7",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "f494dfa1ee55",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Every element was crafted to showcase the depth and clarity of the Fold\u2019s screen while giving viewers a character that felt alive and full of personality."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "A playful symbol of the Fold\u2019s flexibility"
+        },
+        {
+          "_key": "a97444c8a9dc",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 1.7777777777777777,
+            "vimeoURL": "https://vimeo.com/1140388972"
+          }
+        },
+        {
+          "_key": "abf568c5b42c",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "asset": "/assets/a8567301296ac2e5c755ed981ac533820c29e041-2882x1013.png"
+          }
+        },
+        {
+          "_key": "3ccd1bfafc78",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "ef92a23468b6",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e0e9c15a3b69",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "We worked closely with Google\u2019s product design team to ensure the Pixel Fold was recreated with absolute fidelity. Every texture, edge and shift of light was shaped with the same care they poured into the real device. The result is a digital model that doesn\u2019t just look accurate, but feels true to the intent and precision behind the original."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Faithful echo"
+        },
+        {
+          "_key": "35c6f81801e2",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1144555964"
+          }
+        },
+        {
+          "_key": "f94c123ff3e1",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1140389102"
+          }
+        },
+        {
+          "_key": "4d53cad3633c",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "aspectRatio": 0.5625,
+            "vimeoURL": "https://vimeo.com/1140389020"
+          }
+        }
+      ],
+      "description": "A milestone moment for Google as they introduced their next evolution in phone technology, the Pixel Fold.",
+      "images": [
+        {
+          "_key": "71b04a67a652",
+          "_type": "image",
+          "asset": "/assets/3bb41d0ab0a73daca40c791dd14dbb200354b0a5-284x383.png"
+        },
+        {
+          "_key": "066f81ae4ef6",
+          "_type": "image",
+          "asset": "/assets/07f42e9febdb51bcb4ab20034b2adb6e4495db92-284x272.png"
+        },
+        {
+          "_key": "7cf93729652d",
+          "_type": "image",
+          "asset": "/assets/f27b8ad383ba1182fdcb4c36e7efbe4c283a2ead-284x159.png"
+        },
+        {
+          "_key": "197e4edd7f1c",
+          "_type": "image",
+          "asset": "/assets/91737347504fccfa3025fffbe3b755897b9bda74-284x298.png"
+        }
+      ],
+      "order": 10,
+      "services": "3D Visuals\nAnamorphic\nDOOH\nCreative Direction\nMotion Design",
+      "slug": {
+        "_type": "slug",
+        "current": "google-pixel-fold-anamorphic-billboard"
+      },
+      "title": "Pixel Fold\nAnamorphic"
+    },
+    {
+      "_createdAt": "2025-11-28T17:12:44Z",
+      "_id": "dc1af156-77f1-4dbb-a5d5-2b0c07a59839",
+      "_rev": "liUufR2DXuPrl2Js1vAAtZ",
+      "_system": {
+        "base": {
+          "id": "dc1af156-77f1-4dbb-a5d5-2b0c07a59839",
+          "rev": "liUufR2DXuPrl2Js1vA4Y1"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-27T10:40:01Z",
+      "category": [
+        "3D"
+      ],
+      "client": "Mont Blanc",
+      "collaborators": "Montblanc\nCheckland Kindleysides",
+      "content": [
+        {
+          "_key": "f3223509f1fa",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "d4d13264d24b",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "53ae9e5233c8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "To mark the 100th anniversary of Montblanc\u2019s Meisterst\u00fcck, we partnered with Montblanc alongside Checkland Kindleysides to reimagine a true design icon. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "408cfb9a2dc8",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "53ae9e5233c8",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The project explored how a century of craftsmanship and heritage could be translated into a contemporary brand moment, while remaining unmistakably true to the essence of the Meisterst\u00fcck."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Reimagining an Icon"
+        },
+        {
+          "_key": "f04251b7dad4",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1141483188"
+          }
+        },
+        {
+          "_key": "6dbdc8160094",
+          "_type": "twoImageRow",
+          "imageLeft": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141483419"
+          },
+          "imageRight": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141483446"
+          }
+        },
+        {
+          "_key": "048c441f5854",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "67760aef52ce",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4ae5d3f632f2",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "At the heart of the project was a period of focused R&D, exploring how the Meisterst\u00fcck could connect with a more contemporary audience without diluting its character. We developed a reactive, gestural interactive moment designed to feel effortless and intuitive. "
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "29ae1054c999",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "4ae5d3f632f2",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Elegant in its restraint, the experience balanced luxury and interaction in a way that felt natural, frictionless, and quietly confident within a retail environment."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Contemporary Luxury, Thoughtfully Applied"
+        },
+        {
+          "_key": "36be56d30e05",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141483137"
+          }
+        },
+        {
+          "_key": "2e6f6cb5082d",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "9a9bc3e6bd41",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "2950af966e1c",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "A closer look at the Meisterst\u00fcck itself. These moments focused on the precision, materials, and detail behind the product, highlighting the craftsmanship that has defined the Meisterst\u00fcck for a century, and reinforcing its position as a timeless design object."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Celebrating Craftsmanship in Detail"
+        },
+        {
+          "_key": "9f31a7bfdd07",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141483396"
+          }
+        },
+        {
+          "_key": "60c47d618901",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "vimeoURL": "https://vimeo.com/1141483355"
+          }
+        }
+      ],
+      "description": "For the 100th anniversary of the Meisterst\u00fcck, we created a series of 3D animations that celebrated a century of craftsmanship through a contemporary lens.",
+      "images": [
+        {
+          "_key": "e9fd2631fc35",
+          "_type": "image",
+          "asset": "/assets/f1baf2843cec4811bf467dca70f0a8ec53df2be9-568x544.png"
+        },
+        {
+          "_key": "1c2fa2d60d10",
+          "_type": "image",
+          "asset": "/assets/c1f050e4fddb8ffd8a900f9e66fa061f7b0c49b1-568x744.png"
+        },
+        {
+          "_key": "4fc0cccde312",
+          "_type": "image",
+          "asset": "/assets/633f91d5ca96ab92c7c4119c1669671bc654bee4-568x544.png"
+        },
+        {
+          "_key": "cec4f8b63c9a",
+          "_type": "image",
+          "asset": "/assets/d0381687a8a5c699b19f290ab9897a38eeefc9d7-568x376.png"
+        }
+      ],
+      "order": 8,
+      "services": "3D Visuals\nMotion Design\nAudio Design\nInteractive Experience\nCreative Direction",
+      "slug": {
+        "_type": "slug",
+        "current": "montblanc-interactive-clouds-holograms"
+      },
+      "title": "Capturing Exquisite Craftsmanship"
+    },
+    {
+      "_createdAt": "2026-01-23T15:58:39Z",
+      "_id": "e54f3d34-b0fd-4cba-b12b-6a8ab03c48d7",
+      "_rev": "n8FhBWize2lYvXeNfqFIu4",
+      "_system": {
+        "base": {
+          "id": "e54f3d34-b0fd-4cba-b12b-6a8ab03c48d7",
+          "rev": "67j8gdM9LsWSf6XyOe29am"
+        }
+      },
+      "_type": "project",
+      "_updatedAt": "2026-01-23T17:50:16Z",
+      "category": [
+        "Interactive",
+        "Immersive"
+      ],
+      "client": "Heinmann",
+      "collaborators": "Heinemann\nCheckland Kindleysides",
+      "content": [
+        {
+          "_key": "09d73f058feb",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "3ab9b3431ec4",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "81a458d20eb1",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Set within Heinemann\u2019s Copenhagen store, we were tasked with exploring how digital interaction could live comfortably inside a premium retail environment. The goal was not to shout for attention, but to invite curiosity. Something that felt considered, calm, and distinctly Danish."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "b51d5331534e",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "c983329aff0c",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Heinemann wanted to build on their growing use of interactive retail, creating an experience that felt local to Copenhagen while remaining scalable across their wider travel retail network. The challenge was to design something that enhanced dwell time and discovery without interrupting the natural flow of the space or the customer journey."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "ff6347effe71",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "b10eb63ca78e",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "It needed to feel intuitive, beautiful, and genuinely useful. No gimmicks. No learning curve."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "3cb5b560c4f9",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "8cea8eedfd4c",
+                  "_type": "span",
+                  "marks": [],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "d9115c557938",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "c332aaced663",
+                  "_type": "span",
+                  "marks": [],
+                  "text": ""
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ]
+        },
+        {
+          "_key": "000a58b6ff55",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": true,
+            "vimeoURL": "https://vimeo.com/1157632623"
+          }
+        },
+        {
+          "_key": "994a0f6e3e68",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "4453e871dcfe",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "56eb120eb57e",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "With retail experts Checkland Kindleysidses, we partnered to design an interactive experience that blended seamlessly into the store environment, encouraging exploration through touch, movement, and proximity. Rather than pulling people out of the retail moment, the experience worked as an extension of it."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "b29008969285",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "6751310e72ba",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Content, interaction, and visual language were all shaped to feel editorial and premium, rewarding users who chose to engage without demanding it from everyone passing by."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "The Idea"
+        },
+        {
+          "_key": "64252dceec8b",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1157632419"
+          }
+        },
+        {
+          "_key": "fae0f98277fc",
+          "_type": "textLeftRow",
+          "body": [
+            {
+              "_key": "8a63aeb1fc32",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "abac9fdbacbb",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Positioned within the store, the installation responded naturally to how people approached and interacted with it. Shoppers could explore curated product stories, brand content, and recommendations in a way that felt personal and self paced, rewarding both brief moments of engagement and deeper exploration."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "6f492c64ac85",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e9cbf8d3e008",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The interface was deliberately restrained. Clean layouts, considered motion, and subtle transitions created a sense of calm confidence, allowing the experience to sit comfortably within the space without competing for attention."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "7e933ea5621f",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "edfa0e995b7e",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Behind the scenes, the system was built to be robust, flexible, and easily updated, enabling Heinemann to evolve content over time without altering the physical setup. The result was a premium, understated interactive moment that felt at home in Copenhagen, supporting both brand storytelling and customer discovery while reinforcing a more experiential approach to retail."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "The Experience"
+        },
+        {
+          "_key": "b673a812bed1",
+          "_type": "oneImageRow",
+          "image": {
+            "_type": "image",
+            "hasAudio": false,
+            "vimeoURL": "https://vimeo.com/1157632468"
+          }
+        },
+        {
+          "_key": "ca3a71046cf0",
+          "_type": "textRightRow",
+          "body": [
+            {
+              "_key": "aa837263d7d1",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "70c00ebfb5cd",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "As a core aspect of the project, we undertook extensive R&D to develop a real time water simulation that felt textural, responsive, and alive, while remaining stable enough to run continuously, day and night."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "356344ea3bc2",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "e0883e62e9f9",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "The challenge was balancing visual richness with absolute reliability, ensuring the simulation could respond instantly to touch and movement without degradation over time. Through careful optimisation, custom tooling, and repeated stress testing, we created a system that delivered a calm, immersive presence while meeting the practical demands of a 24/7 retail environment. The result was a water simulation that felt natural and expressive, yet engineered for longevity rather than spectacle."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            },
+            {
+              "_key": "e5cd21e96946",
+              "_type": "block",
+              "children": [
+                {
+                  "_key": "efdff7937c0f",
+                  "_type": "span",
+                  "marks": [],
+                  "text": "Take a look are more R&D in our LABS."
+                }
+              ],
+              "markDefs": [],
+              "style": "normal"
+            }
+          ],
+          "title": "Research & Development"
+        }
+      ],
+      "description": "A fluid interactive experience woven into the fabric of Copenhagens airport retail space.",
+      "images": [
+        {
+          "_key": "b8dd0a7aab87",
+          "_type": "image",
+          "asset": "/assets/17ebfb243793c19a986e4b57d45f2e5fa55f78e7-284x383.png"
+        },
+        {
+          "_key": "c759a93e2a28",
+          "_type": "image",
+          "asset": "/assets/782aa03f341993feddfb50195a743c99d0ca099b-284x319.png"
+        },
+        {
+          "_key": "cc9647942b74",
+          "_type": "image",
+          "asset": "/assets/92fe36d84e7789d270587df032f146dbd1269b39-284x319.png"
+        },
+        {
+          "_key": "be460fc9419c",
+          "_type": "image",
+          "asset": "/assets/25afbda4d7f93bc1c3b4e1d4e5b8a5ce21a0180a-284x214.png"
+        }
+      ],
+      "order": 8,
+      "services": "Immersive\nReal-time Interactive\nExperiential\nRetail",
+      "slug": {
+        "_type": "slug",
+        "current": "heinemann-copenhagen-fluid-by-design-interactive-retail"
+      },
+      "title": "Fluid by Design"
+    }
+  ]
+}
