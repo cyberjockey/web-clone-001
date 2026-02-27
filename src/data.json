@@ -67,7 +67,7 @@
       "asset": "/assets/195250563f03d6423593b63f7e35ba5d30964671-568x568.jpg"
     },
     "contactInfo": {
-      "address": "73 Tib St,\nManchester,\nM4 1LS",
+      "address": "123 Andy St,\nNocode City,\nAN 123",
       "status": "status open",
       "time": "09:45"
     },
@@ -113,7 +113,7 @@
     },
     "intersectionText": "Our approach sits where creativity and technical imagination meet. We explore emerging technologies with a practical, artistic eye, shaping them into experiences that feel human and memorable.\n\nOur curiosity is what keeps our work moving forward. It pushes us to stay close to new ideas, new tools and new ways of seeing. It keeps our aesthetics evolving and our technical approach sharp. It\u2019s the energy that ensures every project feels considered and ready for the world it\u2019s going into.",
     "intersectionTitle": "art, technology, experience.",
-    "sectionOneCallout": "Studio Dialect explores how technology can shape the way people move, feel and interact. \n\nFrom websites to installations, we design experiences that sit comfortably at the edge of what\u2019s possible, guided by a belief in thoughtful design, meaningful experiences and a love of solving hard problems.",
+    "sectionOneCallout": "Andynocode explores how technology can shape the way people move, feel and interact. \n\nFrom websites to installations, we design experiences that sit comfortably at the edge of what\u2019s possible, guided by a belief in thoughtful design, meaningful experiences and a love of solving hard problems.",
     "sectionOneCalloutLink": {
       "label": "ALL PROJECTS",
       "url": "/projects"
@@ -562,7 +562,7 @@
         "Interactive"
       ],
       "client": "Haeckels / Dulcie R&D",
-      "collaborators": "Internal Dialect Team",
+      "collaborators": "Internal Andynocode Team",
       "content": [
         {
           "_key": "f1456880ea28",
@@ -1061,7 +1061,7 @@
         "Brand"
       ],
       "client": "Internal R&D",
-      "collaborators": "Internal Dialect Team",
+      "collaborators": "Internal Andynocode Team",
       "content": [
         {
           "_key": "66811c8a3f7b",
@@ -1084,7 +1084,7 @@
                   "_key": "65c56a413aa3",
                   "_type": "span",
                   "marks": [],
-                  "text": "At Dialect, we don\u2019t just build tools; we choreograph moments. Our AI-powered photo booth isn\u2019t just tech, it\u2019s a glimpse into how we rapidly turn emerging technology into immersive, creative experiences."
+                  "text": "At Andynocode, we don\u2019t just build tools; we choreograph moments. Our AI-powered photo booth isn\u2019t just tech, it\u2019s a glimpse into how we rapidly turn emerging technology into immersive, creative experiences."
                 }
               ],
               "markDefs": [],
@@ -1616,7 +1616,7 @@
                   "_key": "7eeda3c00ab8",
                   "_type": "span",
                   "marks": [],
-                  "text": "Back at base, the DIALECT team edited, graded, and published content straight into the WebAR experience while the race unfolded. We built a live editing suite on site so as soon as footage came in from the camera team, we could stitch the high-resolution 360 rushes, review and edit, grade, compress, and push it live into the AR experience. It was a full pipeline running in real time, and it only worked if everything worked. No weak links."
+                  "text": "Back at base, the Andynocode team edited, graded, and published content straight into the WebAR experience while the race unfolded. We built a live editing suite on site so as soon as footage came in from the camera team, we could stitch the high-resolution 360 rushes, review and edit, grade, compress, and push it live into the AR experience. It was a full pipeline running in real time, and it only worked if everything worked. No weak links."
                 }
               ],
               "markDefs": [],
@@ -2173,7 +2173,7 @@
                   "_key": "09f1b05534bc",
                   "_type": "span",
                   "marks": [],
-                  "text": "All 360\u00b0 video content was captured on location by Studio Dialect in the Mont Blanc region, filmed in the heart of the UTMB environment. Working at high altitude and across long, demanding routes, we followed the athletes through real training conditions, grounding the AR experience in authentic places, weather, and terrain."
+                  "text": "All 360\u00b0 video content was captured on location by Andynocode in the Mont Blanc region, filmed in the heart of the UTMB environment. Working at high altitude and across long, demanding routes, we followed the athletes through real training conditions, grounding the AR experience in authentic places, weather, and terrain."
                 }
               ],
               "markDefs": [],

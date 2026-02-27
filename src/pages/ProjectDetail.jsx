@@ -37,7 +37,7 @@ export default function ProjectDetail() {
             {/* Top Left Quadrant */}
             <div className="absolute top-0 left-0 w-1/2 h-[35%] p-[2vw] flex flex-col justify-between">
                 <div>
-                    <img src="/assets/665cfc8e33b59bf61fc71f1fc4db458db3ff346b-1800x1120.png" alt="Dialect Logo" className="h-[1.5vw] object-contain cursor-pointer mix-blend-difference filter invert" onClick={() => navigate('/')} />
+                    <img src="/assets/665cfc8e33b59bf61fc71f1fc4db458db3ff346b-1800x1120.png" alt="Andynocode Logo" className="h-[1.5vw] object-contain cursor-pointer mix-blend-difference filter invert" onClick={() => navigate('/')} />
                 </div>
                 <div className="pr-[4vw] pb-[2vw]">
                     <h1 className="text-[3vw] leading-[1] font-[800] uppercase tracking-tighter mb-[2vw]">

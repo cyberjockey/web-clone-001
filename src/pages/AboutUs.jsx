@@ -24,7 +24,7 @@ export default function AboutUs() {
         >
             {/* Top Bar */}
             <div className="absolute top-0 left-0 w-full p-[2vw] flex justify-between items-start z-10">
-                <img src="/assets/665cfc8e33b59bf61fc71f1fc4db458db3ff346b-1800x1120.png" alt="Dialect Logo" className="h-[1.5vw] object-contain cursor-pointer" onClick={() => navigate('/')} />
+                <img src="/assets/665cfc8e33b59bf61fc71f1fc4db458db3ff346b-1800x1120.png" alt="Andynocode Logo" className="h-[1.5vw] object-contain cursor-pointer" onClick={() => navigate('/')} />
 
                 <div className="flex items-center text-[0.8vw] font-bold tracking-widest gap-[4vw]">
                     <div className="flex gap-[1vw]">

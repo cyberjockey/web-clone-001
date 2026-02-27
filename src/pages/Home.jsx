@@ -106,7 +106,7 @@ export default function Home() {
             }
         })
 
-        // Parallax for DIALECT text
+        // Parallax for ANDYNOCODE text
         gsap.to(".home-body__title-top", {
             scrollTrigger: {
                 trigger: ".home-body__main",
@@ -448,11 +448,11 @@ export default function Home() {
                                 </div>
                             </div>
                             <div className="text-[.7vw] font-[800] tracking-widest uppercase leading-[1.4] text-[#242424]">
-                                DIALECT HQ<br /><br />
+                                ANDYNOCODE HQ<br /><br />
                                 {homePage.contactInfo?.time || '16:10'}<br />
                                 {homePage.contactInfo?.status || 'OPEN'}<br /><br />
                                 <span style={{ whiteSpace: 'pre-line' }}>
-                                    {homePage.contactInfo?.address || "73 TIB ST,\nMANCHESTER,\nM4 1LS"}
+                                    {homePage.contactInfo?.address || "123 ANDY ST,\nNOCODE CITY,\nAN 123"}
                                 </span>
                             </div>
                         </div>
@@ -478,7 +478,7 @@ export default function Home() {
                 <div className="relative z-10 flex flex-col justify-between h-full min-h-[85vh]">
                     {/* Top Section */}
                     <div>
-                        <h2 className="text-[6.5vw] font-bold leading-[0.85] tracking-tighter uppercase m-0 p-0 text-[#242424]" style={{ fontFamily: 'Geist, Helvetica Neue, sans-serif' }}>HELLO@<br />STUDIODIALECT.COM</h2>
+                        <h2 className="text-[6.5vw] font-bold leading-[0.85] tracking-tighter uppercase m-0 p-0 text-[#242424]" style={{ fontFamily: 'Geist, Helvetica Neue, sans-serif' }}>HELLO@<br />ANDYNOCODE.COM</h2>
                         <h4 className="text-[1vw] font-bold mt-[2.5vw] tracking-wider uppercase text-[#242424]">Let's create the new & next</h4>
                     </div>
 
@@ -489,7 +489,7 @@ export default function Home() {
                             {/* Find Us */}
                             <div className="flex">
                                 <h5 className="uppercase w-[12vw] text-[#242424] m-0 font-[700]">Find Us</h5>
-                                <p className="text-[#242424] m-0 font-[600] uppercase">73 Tib St,<br />Manchester,<br />M4 1LS</p>
+                                <p className="text-[#242424] m-0 font-[600] uppercase">123 Andy St,<br />Nocode City,<br />AN 123</p>
                             </div>
 
                             {/* Internal */}
@@ -510,15 +510,15 @@ export default function Home() {
                             <div className="flex">
                                 <h5 className="uppercase w-[12vw] text-[#242424] m-0 font-[700]">External</h5>
                                 <div className="flex flex-col gap-[.25vw]">
-                                    <a href="https://instagram.com/studiodialect" target="_blank" rel="noreferrer" className="hover:opacity-70 transition-opacity text-[#242424] font-[600] uppercase" style={{ cursor: 'none' }}>Instagram</a>
-                                    <a href="https://linkedin.com/company/studiodialect" target="_blank" rel="noreferrer" className="hover:opacity-70 transition-opacity text-[#242424] font-[600] uppercase" style={{ cursor: 'none' }}>LinkedIn</a>
+                                    <a href="https://instagram.com/andynocode" target="_blank" rel="noreferrer" className="hover:opacity-70 transition-opacity text-[#242424] font-[600] uppercase" style={{ cursor: 'none' }}>Instagram</a>
+                                    <a href="https://linkedin.com/company/andynocode" target="_blank" rel="noreferrer" className="hover:opacity-70 transition-opacity text-[#242424] font-[600] uppercase" style={{ cursor: 'none' }}>LinkedIn</a>
                                 </div>
                             </div>
                         </div>
 
                         {/* Right Side: Attribution */}
                         <div className="text-right text-[.7vw] font-bold uppercase tracking-widest flex flex-col items-end gap-[1vw] ml-[auto]">
-                            <p className="leading-[1.6] text-[#242424] m-0 font-[600]">Jon Landon<br />Co-founder & Technical<br />Director</p>
+                            <p className="leading-[1.6] text-[#242424] m-0 font-[600]">Andy<br />Founder &<br />CEO</p>
                             <div className="arrow-link mt-2" style={{ cursor: 'none' }}>
                                 <span className="arrow-link__label">
                                     <span className="arrow-link__label-text" style={{ color: '#242424' }}></span>
@@ -532,11 +532,11 @@ export default function Home() {
                 {/* Copyright Line */}
                 <div className="absolute bottom-0 left-0 w-full bg-[#D2d2d2] border-t border-[#242424] flex justify-between items-center px-[2.5vw] py-[0.8vw] z-30">
                     <div className="flex items-center">
-                        {/* Large DIALECT text SVG logo */}
-                        <img src="https://cdn.sanity.io/images/z4rfkkmu/production/c329db3ba62ea4b4f526ebf815183424cb89d4fb-524x83.svg?w=1080&fm=webp" alt="Dialect Logo" style={{ height: '1.2vw' }} />
+                        {/* Large ANDYNOCODE text SVG logo */}
+                        <img src="https://cdn.sanity.io/images/z4rfkkmu/production/c329db3ba62ea4b4f526ebf815183424cb89d4fb-524x83.svg?w=1080&fm=webp" alt="Andynocode Logo" style={{ height: '1.2vw' }} />
                     </div>
                     <div className="text-[.7vw] font-[600] tracking-widest uppercase">
-                        © {new Date().getFullYear()} Studio Dialect – All Rights Reserved
+                        © {new Date().getFullYear()} Andynocode – All Rights Reserved
                     </div>
                 </div>
             </footer>
